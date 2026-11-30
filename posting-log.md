@@ -52,9 +52,11 @@ Source reply: OpenAI and Google announcement links.
 | 2026-11-30 | 21:30 UTC | News | ANTHROPIC: Dario, pretraining delayed 6 weeks | x.com/testingcatalog/status/2127398318561227167 | c6681317-c766-4913-a498-c71a676a45f8 | Scheduled |
 | 2026-11-30 | 22:05 UTC | Rumour | UNCONFIRMED: Kobeissi, Anthropic post-quantum result | x.com/kimmonismus/status/2127393665194574312 | 7f0cc339-496b-41f0-915d-81a827417165 | Scheduled |
 | 2026-11-30 | 22:40 UTC | News/tip | GOOGLE: Antigravity bans, automated flagging | x.com/testingcatalog/status/2127318706271232223 | dffef662-c06f-40e2-aa2e-e348d3d0ee2f | Scheduled |
+| 2026-11-30 | 20:30 UTC | Quote | NVIDIA: Nemotron 3.5 Super VL browser agent demo quote post | x.com/NVIDIAAI/status/2127448790567211253 | 608cd56d-3654-422e-a87c-c2fee4341fc3 | Scheduled | no (quote) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
 - Nov 2026 model race (Fable 5.2, GPT-6.2, Gemini 4 Neon) once posted
 - Mistral Clipstral, Qwen-Audio-3.1-Live, Anthropic pretraining delay, Kobeissi crypto rumour, Google Antigravity bans (all 30 Nov)
+- NVIDIA Nemotron 3.5 Super VL browser-agent demo (30 Nov)
