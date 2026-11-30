@@ -47,8 +47,14 @@ Source reply: OpenAI and Google announcement links.
 | 2026-11-30 | 18:00 | Tool tip | Post 2, pricing, with sources reply | OpenAI, Google | 2b7a4a5d-ecde-43f1-b27a-31646a66fd76 | Scheduled |
 | 2026-11-30 | 19:30 | What it means | Post 3, Sol vs Astra | OpenAI | 56ecd51c-c361-4572-b051-2016c959a812 | Scheduled |
 | 2026-11-30 | 21:00 | Practical | Post 4, Gemini 4 Neon (lightly shortened) | Google | ac1b0d4a-3a8f-4ae0-bdcd-87e2ffca7a28 | Scheduled |
+| 2026-11-30 | 17:00 UTC | Quote | MISTRAL: Clipstral quote post | x.com/MistralAI/status/2127405079850271079 | e7dfefdd-3c1a-4170-ad45-bf3b6b737893 | Scheduled |
+| 2026-11-30 | 18:45 UTC | Quote | QWEN: Qwen-Audio-3.1-Live quote post | x.com/Alibaba_Qwen/status/2127335657353969688 | ef9537da-0b42-4a3c-ab05-160dda5aeeda | Scheduled |
+| 2026-11-30 | 21:30 UTC | News | ANTHROPIC: Dario, pretraining delayed 6 weeks | x.com/testingcatalog/status/2127398318561227167 | c6681317-c766-4913-a498-c71a676a45f8 | Scheduled |
+| 2026-11-30 | 22:05 UTC | Rumour | UNCONFIRMED: Kobeissi, Anthropic post-quantum result | x.com/kimmonismus/status/2127393665194574312 | 7f0cc339-496b-41f0-915d-81a827417165 | Scheduled |
+| 2026-11-30 | 22:40 UTC | News/tip | GOOGLE: Antigravity bans, automated flagging | x.com/testingcatalog/status/2127318706271232223 | dffef662-c06f-40e2-aa2e-e348d3d0ee2f | Scheduled |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
 - Nov 2026 model race (Fable 5.2, GPT-6.2, Gemini 4 Neon) once posted
+- Mistral Clipstral, Qwen-Audio-3.1-Live, Anthropic pretraining delay, Kobeissi crypto rumour, Google Antigravity bans (all 30 Nov)
