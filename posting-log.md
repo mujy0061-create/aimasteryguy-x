@@ -53,6 +53,9 @@ Source reply: OpenAI and Google announcement links.
 | 2026-11-30 | 22:05 UTC | Rumour | UNCONFIRMED: Kobeissi, Anthropic post-quantum result | x.com/kimmonismus/status/2127393665194574312 | 7f0cc339-496b-41f0-915d-81a827417165 | Scheduled |
 | 2026-11-30 | 22:40 UTC | News/tip | GOOGLE: Antigravity bans, automated flagging | x.com/testingcatalog/status/2127318706271232223 | dffef662-c06f-40e2-aa2e-e348d3d0ee2f | Scheduled |
 | 2026-11-30 | 20:30 UTC | Quote | NVIDIA: Nemotron 3.5 Super VL browser agent demo quote post | x.com/NVIDIAAI/status/2127448790567211253 | 608cd56d-3654-422e-a87c-c2fee4341fc3 | Scheduled | no (quote) |
+| 2026-11-30 | 23:10 UTC | Quote | CLAUDE: Projects beta Team/Enterprise quote post | x.com/claudeai/status/2127510153205608636 | f558c665-8c1d-4c07-a23f-ab9d0c28f59c | Scheduled | no (quote) |
+| 2026-12-01 | 06:30 UTC | Quote | OPENAI: human control / limits on superintelligence quote post | x.com/OpenAI/status/2127474840118702200 | ecac36b4-8d55-4ec1-8ca4-95cfa8cd9a58 | Scheduled | no (quote) |
+| 2026-12-01 | 07:05 UTC | Quote | HIGGSFIELD: Editing Room quote post | x.com/higgsfield_ai/status/2127404355896897999 | 6a439bf3-f7c5-4aa3-9116-3c13fd3ad3a9 | Scheduled | no (quote) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
@@ -60,3 +63,5 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Nov 2026 model race (Fable 5.2, GPT-6.2, Gemini 4 Neon) once posted
 - Mistral Clipstral, Qwen-Audio-3.1-Live, Anthropic pretraining delay, Kobeissi crypto rumour, Google Antigravity bans (all 30 Nov)
 - NVIDIA Nemotron 3.5 Super VL browser-agent demo (30 Nov)
+- Claude Projects beta (30 Nov), OpenAI human-control principles (30 Nov), Higgsfield Editing Room (30 Nov)
+- Also posted 30 Nov: Claude Haiku 5.5 tip, Anthropic IPO closed 20 Nov
