@@ -73,10 +73,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 18:05 UTC | Opinion | Hot take: capability and caution same week (Anthropic lattice + OpenAI limits) | AnthropicAI, OpenAI (reply) | 45d31440-26f2-4525-9970-4c9f680d9736 | Scheduled | no |
 | 2026-12-01 | 18:50 UTC | News | NVIDIA + CEREBRAS: multi-year disaggregated inference collaboration | x.com/cerebras/status/2127704654545121465 (reply) | 51343f17-ec61-436e-b380-00e60ae62818 | Scheduled | yes (cards/20261201-1850.png) |
 | 2026-12-01 | 19:40 UTC | News | GOOGLE: Gemini 4 Argon/Carbon API prices doubled | aistudio.google.com/docs/pricing (reply) | a328efdc-2ce5-4228-8a5f-eb742f6884da | Scheduled | yes (cards/20261201-1940.png) |
+| 2026-12-01 | 20:25 UTC | News | GOOGLE DEEPMIND: CellGemma open model predicts cell reactions to medicines | x.com/GoogleDeepMind/status/2127810443485851867 (reply) | addf1a0a-b355-4da2-90f7-78896971ba0c | Scheduled | yes (cards/20261201-2025.png) |
+| 2026-12-01 | 21:25 UTC | News | RUNWAY: Ideogram 4.6 live on Runway | x.com/runwayml/status/2127798197129281615 (reply) | 64ce5c44-888a-4e3d-9fda-d43b87734a95 | Scheduled | yes (cards/20261201-2125.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Google DeepMind CellGemma, Runway Ideogram 4.6 (1 Dec, 19:00 run)
 - NVIDIA + Cerebras inference collaboration, Gemini 4 Argon/Carbon price doubling (1 Dec, 16:00 run)
 - Hugging Face State of Open Source AI, OpenAI gpt-live-1 EliseAI, Antigravity terms rewrite, Codex Cloud default environments, 'capability and caution' hot take (1 Dec, 15:00 run)
 - Mistral Voxtral Small 24B Voice Arena, Codex Cloud usage stats 3.7x (1 Dec)
