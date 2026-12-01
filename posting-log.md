@@ -98,3 +98,10 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Failed: none.
 - Numbers: Blotato returned no analytics for any post yet (analytics null, nothing synced). Nothing recorded, nothing guessed.
 - Note: the Haiku tip (20:00) and the IPO post (17:30) are not rows in the table above; Blotato ids 10145716 and 10138116.
+
+
+## Status check 2026-12-01, 19:45 UTC
+- Published today (18): 06:30 to 19:40 UTC as in the table above. Scheduled (2): CellGemma 20:25, Runway Ideogram 4.6 21:25. Failed: none.
+- Numbers (scraper): followers 1. Views 0 to 3 per post, likes 0, replies 1 per post (our own source reply). Blotato analytics null for all posts.
+- Best post: none yet, all at noise level. Nothing guessed.
+- Real comments on our posts: none (search returned only mock rows).
