@@ -66,10 +66,16 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 12:05 UTC | Opinion | AI coding race is about who checks code best | OpenAIDevs, ClaudeDevs (reply) | 274afb14-bdc4-459f-baea-9af3cf056859 | Scheduled | no |
 | 2026-12-01 | 12:45 UTC | Quote | MISTRAL: Voxtral Small 24B #1 open-source on Voice Arena Entity Benchmark quote post | x.com/MistralAI/status/2127701393465311549 | 9a988e2d-b916-4e32-a8ec-d66bfd0a6a63 | Scheduled | no (quote) |
 | 2026-12-01 | 13:20 UTC | News | CODEX: Cloud-to-local ratio 0.8x to 3.7x, connection time -40% (OpenAI team member) | x.com/OpenAIDevs/status/2127538370767474906 (reply) | bf8041a9-8214-4f65-a63d-9a75203a07a9 | Scheduled | yes (cards/20261201-1245.png) |
+| 2026-12-01 | 15:45 UTC | News | HUGGING FACE: State of Open Source AI, 3M models, open papers 3:1 | Clement Delangue on X (reply) | ccb0c889-dae2-481a-86a4-aadf96fcfe82 | Scheduled | yes (cards/20261201-1540.png) |
+| 2026-12-01 | 16:20 UTC | News | OPENAI: EliseAI tests gpt-live-1 full-duplex voice | x.com/OpenAIDevs/status/2127775824170385906 (reply) | 8a367ccb-0087-4389-86ac-72ce067847f1 | Scheduled | yes (cards/20261201-1615.png) |
+| 2026-12-01 | 16:55 UTC | News | GOOGLE: Antigravity terms rewritten, breaches only hit Antigravity access | @_mohansolo on X (reply) | 89c86393-bdc3-4ccc-8abe-8ecc36de17a1 | Scheduled | yes (cards/20261201-1650.png) |
+| 2026-12-01 | 17:30 UTC | Tool tip | TOOL TIP: Codex Cloud default environments | x.com/OpenAIDevs/status/2127538370767474906 (reply) | 4418091c-4a79-4e9f-a033-1828b3c94fe7 | Scheduled | no |
+| 2026-12-01 | 18:05 UTC | Opinion | Hot take: capability and caution same week (Anthropic lattice + OpenAI limits) | AnthropicAI, OpenAI (reply) | 45d31440-26f2-4525-9970-4c9f680d9736 | Scheduled | no |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Hugging Face State of Open Source AI, OpenAI gpt-live-1 EliseAI, Antigravity terms rewrite, Codex Cloud default environments, 'capability and caution' hot take (1 Dec, 15:00 run)
 - Mistral Voxtral Small 24B Voice Arena, Codex Cloud usage stats 3.7x (1 Dec)
 - Codex Cloud browser/desktop, Claude Security GitHub Action, Gemini API docs on AI Studio, Claude Projects owner-enable tip, 'who checks code best' opinion (1 Dec)
 - Nov 2026 model race (Fable 5.2, GPT-6.2, Gemini 4 Neon) once posted
