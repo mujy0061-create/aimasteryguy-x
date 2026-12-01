@@ -64,10 +64,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 10:55 UTC | Quote | GOOGLE: AI Studio hosts Gemini API docs, llms.txt quote post | x.com/GoogleAIStudio/status/2127481942493037009 | d868f562-c396-4ae7-8f0c-be0446a44695 | Scheduled | no (quote) |
 | 2026-12-01 | 11:30 UTC | Tool tip | TOOL TIP: switch on Claude Projects as an Owner | x.com/ClaudeDevs/status/2127508383783903626 (reply) | 5a6373aa-2e5f-4de1-b057-ad726172c63c | Scheduled | no |
 | 2026-12-01 | 12:05 UTC | Opinion | AI coding race is about who checks code best | OpenAIDevs, ClaudeDevs (reply) | 274afb14-bdc4-459f-baea-9af3cf056859 | Scheduled | no |
+| 2026-12-01 | 12:45 UTC | Quote | MISTRAL: Voxtral Small 24B #1 open-source on Voice Arena Entity Benchmark quote post | x.com/MistralAI/status/2127701393465311549 | 9a988e2d-b916-4e32-a8ec-d66bfd0a6a63 | Scheduled | no (quote) |
+| 2026-12-01 | 13:20 UTC | News | CODEX: Cloud-to-local ratio 0.8x to 3.7x, connection time -40% (OpenAI team member) | x.com/OpenAIDevs/status/2127538370767474906 (reply) | bf8041a9-8214-4f65-a63d-9a75203a07a9 | Scheduled | yes (cards/20261201-1245.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Mistral Voxtral Small 24B Voice Arena, Codex Cloud usage stats 3.7x (1 Dec)
 - Codex Cloud browser/desktop, Claude Security GitHub Action, Gemini API docs on AI Studio, Claude Projects owner-enable tip, 'who checks code best' opinion (1 Dec)
 - Nov 2026 model race (Fable 5.2, GPT-6.2, Gemini 4 Neon) once posted
 - Mistral Clipstral, Qwen-Audio-3.1-Live, Anthropic pretraining delay, Kobeissi crypto rumour, Google Antigravity bans (all 30 Nov)
