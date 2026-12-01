@@ -71,10 +71,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 16:55 UTC | News | GOOGLE: Antigravity terms rewritten, breaches only hit Antigravity access | @_mohansolo on X (reply) | 89c86393-bdc3-4ccc-8abe-8ecc36de17a1 | Scheduled | yes (cards/20261201-1650.png) |
 | 2026-12-01 | 17:30 UTC | Tool tip | TOOL TIP: Codex Cloud default environments | x.com/OpenAIDevs/status/2127538370767474906 (reply) | 4418091c-4a79-4e9f-a033-1828b3c94fe7 | Scheduled | no |
 | 2026-12-01 | 18:05 UTC | Opinion | Hot take: capability and caution same week (Anthropic lattice + OpenAI limits) | AnthropicAI, OpenAI (reply) | 45d31440-26f2-4525-9970-4c9f680d9736 | Scheduled | no |
+| 2026-12-01 | 18:50 UTC | News | NVIDIA + CEREBRAS: multi-year disaggregated inference collaboration | x.com/cerebras/status/2127704654545121465 (reply) | 51343f17-ec61-436e-b380-00e60ae62818 | Scheduled | yes (cards/20261201-1850.png) |
+| 2026-12-01 | 19:40 UTC | News | GOOGLE: Gemini 4 Argon/Carbon API prices doubled | aistudio.google.com/docs/pricing (reply) | a328efdc-2ce5-4228-8a5f-eb742f6884da | Scheduled | yes (cards/20261201-1940.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- NVIDIA + Cerebras inference collaboration, Gemini 4 Argon/Carbon price doubling (1 Dec, 16:00 run)
 - Hugging Face State of Open Source AI, OpenAI gpt-live-1 EliseAI, Antigravity terms rewrite, Codex Cloud default environments, 'capability and caution' hot take (1 Dec, 15:00 run)
 - Mistral Voxtral Small 24B Voice Arena, Codex Cloud usage stats 3.7x (1 Dec)
 - Codex Cloud browser/desktop, Claude Security GitHub Action, Gemini API docs on AI Studio, Claude Projects owner-enable tip, 'who checks code best' opinion (1 Dec)
