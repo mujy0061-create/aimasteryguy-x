@@ -59,10 +59,16 @@ Source reply: OpenAI and Google announcement links.
 
 | 2026-12-01 | 07:35 UTC | Quote | ANTHROPIC: lattice crypto papers (confirms 30 Nov Kobeissi rumour) quote post | x.com/AnthropicAI/status/2127538548119339339 | f92cee72-5bf0-4004-b47b-8916d3c8bd1e | Scheduled | no (quote) |
 | 2026-12-01 | 08:10 UTC | Quote | RUNWAY: 17 Dec webinar, campaign assets for a catalogue quote post | x.com/runwayml/status/2127446067298152802 | 45354e46-dde4-4faf-a5e0-9cc2ce33bbb5 | Scheduled | no (quote) |
+| 2026-12-01 | 09:45 UTC | Quote | CODEX: Codex Cloud browser and desktop quote post | x.com/OpenAIDevs/status/2127535412822659537 | 9e85596f-2635-4856-8b3f-62e9d0f52b40 | Scheduled | no (quote) |
+| 2026-12-01 | 10:20 UTC | Quote | CLAUDE CODE: Security plugin as GitHub Action quote post | x.com/ClaudeDevs/status/2127487260300079139 | 6aa1cfae-d43e-4719-9a78-aa7ccee1f1b5 | Scheduled | no (quote) |
+| 2026-12-01 | 10:55 UTC | Quote | GOOGLE: AI Studio hosts Gemini API docs, llms.txt quote post | x.com/GoogleAIStudio/status/2127481942493037009 | d868f562-c396-4ae7-8f0c-be0446a44695 | Scheduled | no (quote) |
+| 2026-12-01 | 11:30 UTC | Tool tip | TOOL TIP: switch on Claude Projects as an Owner | x.com/ClaudeDevs/status/2127508383783903626 (reply) | 5a6373aa-2e5f-4de1-b057-ad726172c63c | Scheduled | no |
+| 2026-12-01 | 12:05 UTC | Opinion | AI coding race is about who checks code best | OpenAIDevs, ClaudeDevs (reply) | 274afb14-bdc4-459f-baea-9af3cf056859 | Scheduled | no |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Codex Cloud browser/desktop, Claude Security GitHub Action, Gemini API docs on AI Studio, Claude Projects owner-enable tip, 'who checks code best' opinion (1 Dec)
 - Nov 2026 model race (Fable 5.2, GPT-6.2, Gemini 4 Neon) once posted
 - Mistral Clipstral, Qwen-Audio-3.1-Live, Anthropic pretraining delay, Kobeissi crypto rumour, Google Antigravity bans (all 30 Nov)
 - NVIDIA Nemotron 3.5 Super VL browser-agent demo (30 Nov)
