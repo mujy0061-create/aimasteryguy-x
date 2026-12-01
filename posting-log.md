@@ -57,6 +57,9 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 06:30 UTC | Quote | OPENAI: human control / limits on superintelligence quote post | x.com/OpenAI/status/2127474840118702200 | ecac36b4-8d55-4ec1-8ca4-95cfa8cd9a58 | Scheduled | no (quote) |
 | 2026-12-01 | 07:05 UTC | Quote | HIGGSFIELD: Editing Room quote post | x.com/higgsfield_ai/status/2127404355896897999 | 6a439bf3-f7c5-4aa3-9116-3c13fd3ad3a9 | Scheduled | no (quote) |
 
+| 2026-12-01 | 07:35 UTC | Quote | ANTHROPIC: lattice crypto papers (confirms 30 Nov Kobeissi rumour) quote post | x.com/AnthropicAI/status/2127538548119339339 | f92cee72-5bf0-4004-b47b-8916d3c8bd1e | Scheduled | no (quote) |
+| 2026-12-01 | 08:10 UTC | Quote | RUNWAY: 17 Dec webinar, campaign assets for a catalogue quote post | x.com/runwayml/status/2127446067298152802 | 45354e46-dde4-4faf-a5e0-9cc2ce33bbb5 | Scheduled | no (quote) |
+
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
@@ -64,6 +67,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Mistral Clipstral, Qwen-Audio-3.1-Live, Anthropic pretraining delay, Kobeissi crypto rumour, Google Antigravity bans (all 30 Nov)
 - NVIDIA Nemotron 3.5 Super VL browser-agent demo (30 Nov)
 - Claude Projects beta (30 Nov), OpenAI human-control principles (30 Nov), Higgsfield Editing Room (30 Nov)
+- Anthropic lattice cryptography papers (1 Dec), Runway 17 Dec webinar (1 Dec)
 - Also posted 30 Nov: Claude Haiku 5.5 tip, Anthropic IPO closed 20 Nov
 
 
