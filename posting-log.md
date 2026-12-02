@@ -77,10 +77,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 21:25 UTC | News | RUNWAY: Ideogram 4.6 live on Runway | x.com/runwayml/status/2127798197129281615 (reply) | 64ce5c44-888a-4e3d-9fda-d43b87734a95 | Scheduled | yes (cards/20261201-2125.png) |
 | 2026-12-02 | 07:32 UTC | News | OPENAI: GPT-6.2 Cyber + $25M AWS credits | x.com/OpenAI/status/2127923202923860274 (reply) | 56d92054-8daf-4498-af68-e24f1a5b6fbe | Scheduled | yes (cards/20261202-0735.png) |
 | 2026-12-02 | 08:32 UTC | Opinion | Hot take: Qwen3.8-27B Hub record, most people don't need frontier | x.com/Alibaba_Qwen/status/2127795835341840412 (reply) | e20e42d9-a590-45ca-8646-6704bf41de12 | Scheduled | no |
+| 2026-12-02 | 10:32 UTC | News | NVIDIA: Nemotron 4 Super announced, due early 2027 | x.com/NVIDIAAI/status/2127873158245998930 (reply) | 7cb77475-795b-4861-a875-635e78a9b132 | Scheduled | yes (cards/20261202-1030.png) |
+| 2026-12-02 | 11:32 UTC | News | Z.AI: GLM-5.4 API live, same price as GLM-5.3 | x.com/Zai_org/status/2127978422441767192 (reply) | 25fa5579-9f61-400e-93ab-c40bf59a9984 | Scheduled | yes (cards/20261202-1130.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- NVIDIA Nemotron 4 Super, Z.AI GLM-5.4 (2 Dec, 10:00 run)
 - OpenAI GPT-6.2 Cyber + AWS credits, Qwen3.8-27B Hub record hot take (2 Dec, 07:00 run)
 - Google DeepMind CellGemma, Runway Ideogram 4.6 (1 Dec, 19:00 run)
 - NVIDIA + Cerebras inference collaboration, Gemini 4 Argon/Carbon price doubling (1 Dec, 16:00 run)
