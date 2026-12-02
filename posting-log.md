@@ -84,10 +84,13 @@ Source reply: OpenAI and Google announcement links.
 
 | 2026-12-02 | 16:31 UTC | News | OPENAI: Dots now in ChatGPT Plus/Pro/Business/Enterprise worldwide incl UK/EU | x.com/OpenAI/status/2128136924430991456 (reply) | 991a1cf6-4c49-41c9-b263-30d164bb317d | Scheduled | yes (cards/20261202-1631.png) |
 | 2026-12-02 | 17:31 UTC | Quote/Opinion | Hot take: Garvan Institute + Claude medicine research, rate labs on this not leaderboards | x.com/claudeai/status/2128148913991397700 | 218bd0ef-2090-43a2-891b-954cf23b5ca5 | Scheduled | no (quote) |
+| 2026-12-02 | 19:32 UTC | News | GOOGLE: Gemini 4 Live + Live Translate, Translate is the sleeper | x.com/GoogleDeepMind/status/2128176059686248660 (reply) | f50eb9f7-e538-4342-88da-e12ae89ed66c | Scheduled | yes (cards/20261202-1930.png) |
+| 2026-12-02 | 20:32 UTC | News | ANTHROPIC: wellbeing study ~2,000 Claude users, how not how much | x.com/AnthropicAI/status/2128191064435802542 (reply) | 69847b1c-3787-4f82-bd6f-212a20adf8bd | Scheduled | yes (cards/20261202-2030.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Google Gemini 4 Live + Live Translate, Anthropic wellbeing study (2 Dec, 19:00 run)
 - OpenAI Dots included in all paid plans worldwide, Claude/Garvan Institute medicine research hot take (2 Dec, 16:00 run)
 - OpenAI ChatGPT gift cards, Codex City Farmers robot arm (2 Dec, 13:00 run)
 - NVIDIA Nemotron 4 Super, Z.AI GLM-5.4 (2 Dec, 10:00 run)
