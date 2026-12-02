@@ -82,9 +82,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-02 | 13:32 UTC | News | OPENAI: ChatGPT gift cards US $15-$250 | help.openai.com gift cards article (reply) | 67a8161b-ebc0-43f2-8b8a-e011e07842e3 | Scheduled | yes (cards/20261202-1332.png) |
 | 2026-12-02 | 14:32 UTC | News | CODEX: City Farmers robot arm, strawberry gripper | x.com/OpenAIDevs/status/2127920075009302701 (reply) | 053dc52a-39d0-41b9-bc30-aaf605cc6109 | Scheduled | yes (cards/20261202-1432.png) |
 
+| 2026-12-02 | 16:31 UTC | News | OPENAI: Dots now in ChatGPT Plus/Pro/Business/Enterprise worldwide incl UK/EU | x.com/OpenAI/status/2128136924430991456 (reply) | 991a1cf6-4c49-41c9-b263-30d164bb317d | Scheduled | yes (cards/20261202-1631.png) |
+| 2026-12-02 | 17:31 UTC | Quote/Opinion | Hot take: Garvan Institute + Claude medicine research, rate labs on this not leaderboards | x.com/claudeai/status/2128148913991397700 | 218bd0ef-2090-43a2-891b-954cf23b5ca5 | Scheduled | no (quote) |
+
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- OpenAI Dots included in all paid plans worldwide, Claude/Garvan Institute medicine research hot take (2 Dec, 16:00 run)
 - OpenAI ChatGPT gift cards, Codex City Farmers robot arm (2 Dec, 13:00 run)
 - NVIDIA Nemotron 4 Super, Z.AI GLM-5.4 (2 Dec, 10:00 run)
 - OpenAI GPT-6.2 Cyber + AWS credits, Qwen3.8-27B Hub record hot take (2 Dec, 07:00 run)
