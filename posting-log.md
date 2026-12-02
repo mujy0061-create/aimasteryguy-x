@@ -75,10 +75,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-01 | 19:40 UTC | News | GOOGLE: Gemini 4 Argon/Carbon API prices doubled | aistudio.google.com/docs/pricing (reply) | a328efdc-2ce5-4228-8a5f-eb742f6884da | Scheduled | yes (cards/20261201-1940.png) |
 | 2026-12-01 | 20:25 UTC | News | GOOGLE DEEPMIND: CellGemma open model predicts cell reactions to medicines | x.com/GoogleDeepMind/status/2127810443485851867 (reply) | addf1a0a-b355-4da2-90f7-78896971ba0c | Scheduled | yes (cards/20261201-2025.png) |
 | 2026-12-01 | 21:25 UTC | News | RUNWAY: Ideogram 4.6 live on Runway | x.com/runwayml/status/2127798197129281615 (reply) | 64ce5c44-888a-4e3d-9fda-d43b87734a95 | Scheduled | yes (cards/20261201-2125.png) |
+| 2026-12-02 | 07:32 UTC | News | OPENAI: GPT-6.2 Cyber + $25M AWS credits | x.com/OpenAI/status/2127923202923860274 (reply) | 56d92054-8daf-4498-af68-e24f1a5b6fbe | Scheduled | yes (cards/20261202-0735.png) |
+| 2026-12-02 | 08:32 UTC | Opinion | Hot take: Qwen3.8-27B Hub record, most people don't need frontier | x.com/Alibaba_Qwen/status/2127795835341840412 (reply) | e20e42d9-a590-45ca-8646-6704bf41de12 | Scheduled | no |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- OpenAI GPT-6.2 Cyber + AWS credits, Qwen3.8-27B Hub record hot take (2 Dec, 07:00 run)
 - Google DeepMind CellGemma, Runway Ideogram 4.6 (1 Dec, 19:00 run)
 - NVIDIA + Cerebras inference collaboration, Gemini 4 Argon/Carbon price doubling (1 Dec, 16:00 run)
 - Hugging Face State of Open Source AI, OpenAI gpt-live-1 EliseAI, Antigravity terms rewrite, Codex Cloud default environments, 'capability and caution' hot take (1 Dec, 15:00 run)
