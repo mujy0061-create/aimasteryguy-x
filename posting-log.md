@@ -121,3 +121,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers (scraper): followers 1. Views 0 to 3 per post, likes 0, replies 1 per post (our own source reply). Blotato analytics null for all posts.
 - Best post: none yet, all at noise level. Nothing guessed.
 - Real comments on our posts: none (search returned only mock rows).
+
+## Status check 2026-12-02, 19:50 UTC
+- Published today (9): 07:32, 08:32, 10:32, 11:32, 13:32, 14:32, 16:31, 17:31, 19:32 UTC. Scheduled (1): wellbeing 20:32. Failed: none.
+- Numbers: scraper returned no rows for @AIMasteryGuy (mock only); Blotato analytics null. Nothing recorded.
+- Real comments on our posts: none.
