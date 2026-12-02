@@ -79,10 +79,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-02 | 08:32 UTC | Opinion | Hot take: Qwen3.8-27B Hub record, most people don't need frontier | x.com/Alibaba_Qwen/status/2127795835341840412 (reply) | e20e42d9-a590-45ca-8646-6704bf41de12 | Scheduled | no |
 | 2026-12-02 | 10:32 UTC | News | NVIDIA: Nemotron 4 Super announced, due early 2027 | x.com/NVIDIAAI/status/2127873158245998930 (reply) | 7cb77475-795b-4861-a875-635e78a9b132 | Scheduled | yes (cards/20261202-1030.png) |
 | 2026-12-02 | 11:32 UTC | News | Z.AI: GLM-5.4 API live, same price as GLM-5.3 | x.com/Zai_org/status/2127978422441767192 (reply) | 25fa5579-9f61-400e-93ab-c40bf59a9984 | Scheduled | yes (cards/20261202-1130.png) |
+| 2026-12-02 | 13:32 UTC | News | OPENAI: ChatGPT gift cards US $15-$250 | help.openai.com gift cards article (reply) | 67a8161b-ebc0-43f2-8b8a-e011e07842e3 | Scheduled | yes (cards/20261202-1332.png) |
+| 2026-12-02 | 14:32 UTC | News | CODEX: City Farmers robot arm, strawberry gripper | x.com/OpenAIDevs/status/2127920075009302701 (reply) | 053dc52a-39d0-41b9-bc30-aaf605cc6109 | Scheduled | yes (cards/20261202-1432.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- OpenAI ChatGPT gift cards, Codex City Farmers robot arm (2 Dec, 13:00 run)
 - NVIDIA Nemotron 4 Super, Z.AI GLM-5.4 (2 Dec, 10:00 run)
 - OpenAI GPT-6.2 Cyber + AWS credits, Qwen3.8-27B Hub record hot take (2 Dec, 07:00 run)
 - Google DeepMind CellGemma, Runway Ideogram 4.6 (1 Dec, 19:00 run)
