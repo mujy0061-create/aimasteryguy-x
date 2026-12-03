@@ -94,10 +94,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-03 | 14:31 UTC | News | CLAUDE: on-premises via AWS AI Factories, regulated industries the audience | x.com/claudeai/status/2128280613883162826 (reply) | 8b86148b-2182-40ea-84bb-41b5a5a11b61 | Scheduled | yes (cards/20261203-1431.png) |
 | 2026-12-03 | 16:32 UTC | News | CLAUDE: now on Apple Watch, voice chats from wrist, gimmick for long chats but fine for quick questions | x.com/claudeai/status/2128507514912407674 (reply) | 5be5a783-a8f6-4c4b-b4a6-97c308a6c29a | Scheduled | yes (cards/20261203-1632.png) |
 | 2026-12-03 | 17:32 UTC | News | MISTRAL: Crashtral 1.5B crash physics model, open weights January | x.com/MistralAI/status/2128490064321679480 (reply) | 482ce25e-3059-441b-8800-11917002eeaa | Scheduled | yes (cards/20261203-1732.png) |
+| 2026-12-03 | 19:31 UTC | News | CLAUDE: Personal Finance beta to all US Pro/Max/Ultra, want to see data access first | x.com/claudeai/status/2128554320027066723 (reply) | 0a349d3b-35ef-46ac-9275-ef8f54dbf2a1 | Scheduled | yes (cards/20261203-1930.png) |
+| 2026-12-03 | 20:31 UTC | Opinion | OpenAI alignment measurement post, one generation's evidence may not be enough for the next | x.com/OpenAI/status/2128551052429635794 (reply) | ecc4e5a5-b251-4cbe-bcbb-0d3186548c4f | Scheduled | no |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Claude Personal Finance beta, OpenAI alignment measurement post (3 Dec, 19:00 run)
 - Claude on Apple Watch, Mistral Crashtral crash physics model (3 Dec, 16:00 run)
 - Resource list 3 Dec: Jan, Upscayl, OpenCode, Ollama (do not list again before 17 Dec); Claude on-prem via AWS AI Factories (3 Dec, 13:00 run)
 - Mistral AI output marking/detection, Cloudflare CEO quote on post-quantum warning (3 Dec, 10:00 run)
