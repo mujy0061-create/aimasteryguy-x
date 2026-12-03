@@ -90,10 +90,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-03 | 08:32 UTC | News | SECURITY: joint statement of 8 tech firms backing NIST post-quantum crypto migration | x.com/OpenAI/status/2128337212819357795 (reply) | faef1ba6-24f1-4cbe-b0a1-0930488a0dab | Scheduled | yes (cards/20261203-0835.png) |
 | 2026-12-03 | 10:32 UTC | News | MISTRAL: AI output marking and detection across products, marking on by default in Vibe | x.com/MistralAI/status/2128416994567348586 (reply) | 99bf387d-0092-48ad-8720-103a581607a2 | Scheduled | yes (cards/20261203-1030.png) |
 | 2026-12-03 | 11:32 UTC | Quote/Opinion | Cloudflare CEO on post-quantum warning ("briefed on something"), stop treating migration as 2030 problem | x.com/eastdakota/status/2128329678633287903 | 32d61c16-4b57-4f0b-acc9-a7b2ad52f9d5 | Scheduled | no (quote) |
+| 2026-12-03 | 13:31 UTC | Resource list | TOOL LIST thread: 4 AI tools if tired of subscriptions (Jan, Upscayl, OpenCode, Ollama) | jan.ai, upscayl.org, opencode.ai, ollama.com (replies) | ace3a079-7940-45a9-a313-962a7c5cf532 | Scheduled | yes (cards/20261203-1331.png) |
+| 2026-12-03 | 14:31 UTC | News | CLAUDE: on-premises via AWS AI Factories, regulated industries the audience | x.com/claudeai/status/2128280613883162826 (reply) | 8b86148b-2182-40ea-84bb-41b5a5a11b61 | Scheduled | yes (cards/20261203-1431.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Resource list 3 Dec: Jan, Upscayl, OpenCode, Ollama (do not list again before 17 Dec); Claude on-prem via AWS AI Factories (3 Dec, 13:00 run)
 - Mistral AI output marking/detection, Cloudflare CEO quote on post-quantum warning (3 Dec, 10:00 run)
 - OpenAI models on Build (formerly Cursor), joint post-quantum cryptography statement (3 Dec, 07:00 run)
 - Google Gemini 4 Live + Live Translate, Anthropic wellbeing study (2 Dec, 19:00 run)
