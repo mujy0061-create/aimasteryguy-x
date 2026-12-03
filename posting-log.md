@@ -86,10 +86,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-02 | 17:31 UTC | Quote/Opinion | Hot take: Garvan Institute + Claude medicine research, rate labs on this not leaderboards | x.com/claudeai/status/2128148913991397700 | 218bd0ef-2090-43a2-891b-954cf23b5ca5 | Scheduled | no (quote) |
 | 2026-12-02 | 19:32 UTC | News | GOOGLE: Gemini 4 Live + Live Translate, Translate is the sleeper | x.com/GoogleDeepMind/status/2128176059686248660 (reply) | f50eb9f7-e538-4342-88da-e12ae89ed66c | Scheduled | yes (cards/20261202-1930.png) |
 | 2026-12-02 | 20:32 UTC | News | ANTHROPIC: wellbeing study ~2,000 Claude users, how not how much | x.com/AnthropicAI/status/2128191064435802542 (reply) | 69847b1c-3787-4f82-bd6f-212a20adf8bd | Scheduled | yes (cards/20261202-2030.png) |
+| 2026-12-03 | 07:32 UTC | News | OPENAI: OpenAI models incl Astra come to Build (formerly Cursor) after new SpaceX agreement | x.com/OpenAI/status/2128275305320399293 (reply) | eef26a37-066d-40b1-9b28-9e04cef0b373 | Scheduled | yes (cards/20261203-0735.png) |
+| 2026-12-03 | 08:32 UTC | News | SECURITY: joint statement of 8 tech firms backing NIST post-quantum crypto migration | x.com/OpenAI/status/2128337212819357795 (reply) | faef1ba6-24f1-4cbe-b0a1-0930488a0dab | Scheduled | yes (cards/20261203-0835.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- OpenAI models on Build (formerly Cursor), joint post-quantum cryptography statement (3 Dec, 07:00 run)
 - Google Gemini 4 Live + Live Translate, Anthropic wellbeing study (2 Dec, 19:00 run)
 - OpenAI Dots included in all paid plans worldwide, Claude/Garvan Institute medicine research hot take (2 Dec, 16:00 run)
 - OpenAI ChatGPT gift cards, Codex City Farmers robot arm (2 Dec, 13:00 run)
