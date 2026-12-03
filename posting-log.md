@@ -88,10 +88,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-02 | 20:32 UTC | News | ANTHROPIC: wellbeing study ~2,000 Claude users, how not how much | x.com/AnthropicAI/status/2128191064435802542 (reply) | 69847b1c-3787-4f82-bd6f-212a20adf8bd | Scheduled | yes (cards/20261202-2030.png) |
 | 2026-12-03 | 07:32 UTC | News | OPENAI: OpenAI models incl Astra come to Build (formerly Cursor) after new SpaceX agreement | x.com/OpenAI/status/2128275305320399293 (reply) | eef26a37-066d-40b1-9b28-9e04cef0b373 | Scheduled | yes (cards/20261203-0735.png) |
 | 2026-12-03 | 08:32 UTC | News | SECURITY: joint statement of 8 tech firms backing NIST post-quantum crypto migration | x.com/OpenAI/status/2128337212819357795 (reply) | faef1ba6-24f1-4cbe-b0a1-0930488a0dab | Scheduled | yes (cards/20261203-0835.png) |
+| 2026-12-03 | 10:32 UTC | News | MISTRAL: AI output marking and detection across products, marking on by default in Vibe | x.com/MistralAI/status/2128416994567348586 (reply) | 99bf387d-0092-48ad-8720-103a581607a2 | Scheduled | yes (cards/20261203-1030.png) |
+| 2026-12-03 | 11:32 UTC | Quote/Opinion | Cloudflare CEO on post-quantum warning ("briefed on something"), stop treating migration as 2030 problem | x.com/eastdakota/status/2128329678633287903 | 32d61c16-4b57-4f0b-acc9-a7b2ad52f9d5 | Scheduled | no (quote) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Mistral AI output marking/detection, Cloudflare CEO quote on post-quantum warning (3 Dec, 10:00 run)
 - OpenAI models on Build (formerly Cursor), joint post-quantum cryptography statement (3 Dec, 07:00 run)
 - Google Gemini 4 Live + Live Translate, Anthropic wellbeing study (2 Dec, 19:00 run)
 - OpenAI Dots included in all paid plans worldwide, Claude/Garvan Institute medicine research hot take (2 Dec, 16:00 run)
