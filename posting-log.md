@@ -92,10 +92,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-03 | 11:32 UTC | Quote/Opinion | Cloudflare CEO on post-quantum warning ("briefed on something"), stop treating migration as 2030 problem | x.com/eastdakota/status/2128329678633287903 | 32d61c16-4b57-4f0b-acc9-a7b2ad52f9d5 | Scheduled | no (quote) |
 | 2026-12-03 | 13:31 UTC | Resource list | TOOL LIST thread: 4 AI tools if tired of subscriptions (Jan, Upscayl, OpenCode, Ollama) | jan.ai, upscayl.org, opencode.ai, ollama.com (replies) | ace3a079-7940-45a9-a313-962a7c5cf532 | Scheduled | yes (cards/20261203-1331.png) |
 | 2026-12-03 | 14:31 UTC | News | CLAUDE: on-premises via AWS AI Factories, regulated industries the audience | x.com/claudeai/status/2128280613883162826 (reply) | 8b86148b-2182-40ea-84bb-41b5a5a11b61 | Scheduled | yes (cards/20261203-1431.png) |
+| 2026-12-03 | 16:32 UTC | News | CLAUDE: now on Apple Watch, voice chats from wrist, gimmick for long chats but fine for quick questions | x.com/claudeai/status/2128507514912407674 (reply) | 5be5a783-a8f6-4c4b-b4a6-97c308a6c29a | Scheduled | yes (cards/20261203-1632.png) |
+| 2026-12-03 | 17:32 UTC | News | MISTRAL: Crashtral 1.5B crash physics model, open weights January | x.com/MistralAI/status/2128490064321679480 (reply) | 482ce25e-3059-441b-8800-11917002eeaa | Scheduled | yes (cards/20261203-1732.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Claude on Apple Watch, Mistral Crashtral crash physics model (3 Dec, 16:00 run)
 - Resource list 3 Dec: Jan, Upscayl, OpenCode, Ollama (do not list again before 17 Dec); Claude on-prem via AWS AI Factories (3 Dec, 13:00 run)
 - Mistral AI output marking/detection, Cloudflare CEO quote on post-quantum warning (3 Dec, 10:00 run)
 - OpenAI models on Build (formerly Cursor), joint post-quantum cryptography statement (3 Dec, 07:00 run)
