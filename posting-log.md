@@ -102,6 +102,8 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-04 | 11:31 UTC | Opinion | Hot take: test models on boring own work, not launch demos | none | 15c741b3-2e3d-4cff-974f-d7e7c7dee875 | Scheduled | no |
 | 2026-12-04 | 13:31 UTC | News | OPENAI: economic research, frontier-model requests per business user up 3.5x, hardest work to best model | openai.com/index/the-demand-for-frontier-intelligence (reply) | 0fa30aa8-b8f9-4862-8d73-ea3f2258333a | Scheduled | yes (cards/20261204-1330.png) |
 | 2026-12-04 | 14:31 UTC | News | CLAUDE: Claude Design moved into Claude, old site closes 14 Dec | claude.com/changelog (reply) | 18021e19-ec33-4b86-9a8a-2b251a8adf62 | Scheduled | yes (cards/20261204-1430.png) |
+| 2026-12-04 | 16:31 UTC | Weekly thread | THIS WEEK IN AI 30 Nov-4 Dec, 6-post ranking: Qwen4-35B, post-quantum, Claude on-prem AWS, Gemini 4 price doubling, Crashtral | earlier log sources | ca397cc3-8083-4444-9a0d-49efcc91f0e1 | Scheduled | yes (cards/20261204-1630.png) |
+| 2026-12-04 | 17:31 UTC | News | OPENAI: Foundation $100M Frontier for All for nonprofits, any-tool choice credible | x.com/OpenAI/status/2128580034936087028 (reply) | ce76576f-a6bd-41ce-9e2d-3be7acd883f2 | Scheduled | yes (cards/20261204-1730.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
@@ -109,6 +111,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - OpenAI frontier demand research (3.5x), Claude Design moved into Claude (4 Dec, 13:00 run). Skipped: MiniMax M4, MAI Transcribe 2.5, Gemini API mid-chat system instructions (leads only, not confirmed)
 - NVIDIA Nemotron 3.5 Super VL Indic boost, 'test models on boring work' hot take (4 Dec, 10:00 run). Skipped: Gemini 4 Neon in AI Mode and Anthropic Terraform provider (leads only, not confirmed)
 - Qwen4-35B-A3B open release, small open model vs frontier subscription hot take (4 Dec, 07:00 run). Skipped unconfirmed: DeepSeek may stop open-sourcing (Bloomberg, not confirmed), OpenAI revenue vs target (leads only)
+- This week in AI thread, OpenAI Foundation Frontier for All $100M (4 Dec, 16:00 run). Skipped unconfirmed: DeepSeek open-weight safety (Bloomberg), OpenAI revenue (WSJ), MedGemma 2 left for later
 - Claude Personal Finance beta, OpenAI alignment measurement post (3 Dec, 19:00 run)
 - Claude on Apple Watch, Mistral Crashtral crash physics model (3 Dec, 16:00 run)
 - Resource list 3 Dec: Jan, Upscayl, OpenCode, Ollama (do not list again before 17 Dec); Claude on-prem via AWS AI Factories (3 Dec, 13:00 run)
