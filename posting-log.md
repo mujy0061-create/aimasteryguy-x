@@ -98,10 +98,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-03 | 20:31 UTC | Opinion | OpenAI alignment measurement post, one generation's evidence may not be enough for the next | x.com/OpenAI/status/2128551052429635794 (reply) | ecc4e5a5-b251-4cbe-bcbb-0d3186548c4f | Scheduled | no |
 | 2026-12-04 | 07:31 UTC | News | QWEN: Qwen4-35B-A3B open weights Apache 2.0, 35B/3B active, 1M context; underrated | x.com/Alibaba_Qwen/status/2128672205282435077 (reply) | b445f20d-fd20-495b-8dd7-3c0073830689 | Scheduled | yes (cards/20261204-0731.png) |
 | 2026-12-04 | 08:31 UTC | Opinion | Hot take: small open model on own machine beats frontier subscription for everyday tasks | none | 5a4b37d0-01b2-4e5e-b12e-9fb66c625861 | Scheduled | no |
+| 2026-12-04 | 10:31 UTC | News | NVIDIA: Nemotron 3.5 Super VL Indic boost, 10B Indic tokens, open models beyond English underrated | x.com/NVIDIAAI/status/2128723613243081190 + arxiv 2610.38095 (reply) | 532f209e-af24-4eae-8219-967448bd5a13 | Scheduled | yes (cards/20261204-1031.png) |
+| 2026-12-04 | 11:31 UTC | Opinion | Hot take: test models on boring own work, not launch demos | none | 15c741b3-2e3d-4cff-974f-d7e7c7dee875 | Scheduled | no |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- NVIDIA Nemotron 3.5 Super VL Indic boost, 'test models on boring work' hot take (4 Dec, 10:00 run). Skipped: Gemini 4 Neon in AI Mode and Anthropic Terraform provider (leads only, not confirmed)
 - Qwen4-35B-A3B open release, small open model vs frontier subscription hot take (4 Dec, 07:00 run). Skipped unconfirmed: DeepSeek may stop open-sourcing (Bloomberg, not confirmed), OpenAI revenue vs target (leads only)
 - Claude Personal Finance beta, OpenAI alignment measurement post (3 Dec, 19:00 run)
 - Claude on Apple Watch, Mistral Crashtral crash physics model (3 Dec, 16:00 run)
