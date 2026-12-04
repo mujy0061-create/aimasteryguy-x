@@ -96,10 +96,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-03 | 17:32 UTC | News | MISTRAL: Crashtral 1.5B crash physics model, open weights January | x.com/MistralAI/status/2128490064321679480 (reply) | 482ce25e-3059-441b-8800-11917002eeaa | Scheduled | yes (cards/20261203-1732.png) |
 | 2026-12-03 | 19:31 UTC | News | CLAUDE: Personal Finance beta to all US Pro/Max/Ultra, want to see data access first | x.com/claudeai/status/2128554320027066723 (reply) | 0a349d3b-35ef-46ac-9275-ef8f54dbf2a1 | Scheduled | yes (cards/20261203-1930.png) |
 | 2026-12-03 | 20:31 UTC | Opinion | OpenAI alignment measurement post, one generation's evidence may not be enough for the next | x.com/OpenAI/status/2128551052429635794 (reply) | ecc4e5a5-b251-4cbe-bcbb-0d3186548c4f | Scheduled | no |
+| 2026-12-04 | 07:31 UTC | News | QWEN: Qwen4-35B-A3B open weights Apache 2.0, 35B/3B active, 1M context; underrated | x.com/Alibaba_Qwen/status/2128672205282435077 (reply) | b445f20d-fd20-495b-8dd7-3c0073830689 | Scheduled | yes (cards/20261204-0731.png) |
+| 2026-12-04 | 08:31 UTC | Opinion | Hot take: small open model on own machine beats frontier subscription for everyday tasks | none | 5a4b37d0-01b2-4e5e-b12e-9fb66c625861 | Scheduled | no |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- Qwen4-35B-A3B open release, small open model vs frontier subscription hot take (4 Dec, 07:00 run). Skipped unconfirmed: DeepSeek may stop open-sourcing (Bloomberg, not confirmed), OpenAI revenue vs target (leads only)
 - Claude Personal Finance beta, OpenAI alignment measurement post (3 Dec, 19:00 run)
 - Claude on Apple Watch, Mistral Crashtral crash physics model (3 Dec, 16:00 run)
 - Resource list 3 Dec: Jan, Upscayl, OpenCode, Ollama (do not list again before 17 Dec); Claude on-prem via AWS AI Factories (3 Dec, 13:00 run)
