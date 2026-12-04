@@ -100,10 +100,13 @@ Source reply: OpenAI and Google announcement links.
 | 2026-12-04 | 08:31 UTC | Opinion | Hot take: small open model on own machine beats frontier subscription for everyday tasks | none | 5a4b37d0-01b2-4e5e-b12e-9fb66c625861 | Scheduled | no |
 | 2026-12-04 | 10:31 UTC | News | NVIDIA: Nemotron 3.5 Super VL Indic boost, 10B Indic tokens, open models beyond English underrated | x.com/NVIDIAAI/status/2128723613243081190 + arxiv 2610.38095 (reply) | 532f209e-af24-4eae-8219-967448bd5a13 | Scheduled | yes (cards/20261204-1031.png) |
 | 2026-12-04 | 11:31 UTC | Opinion | Hot take: test models on boring own work, not launch demos | none | 15c741b3-2e3d-4cff-974f-d7e7c7dee875 | Scheduled | no |
+| 2026-12-04 | 13:31 UTC | News | OPENAI: economic research, frontier-model requests per business user up 3.5x, hardest work to best model | openai.com/index/the-demand-for-frontier-intelligence (reply) | 0fa30aa8-b8f9-4862-8d73-ea3f2258333a | Scheduled | yes (cards/20261204-1330.png) |
+| 2026-12-04 | 14:31 UTC | News | CLAUDE: Claude Design moved into Claude, old site closes 14 Dec | claude.com/changelog (reply) | 18021e19-ec33-4b86-9a8a-2b251a8adf62 | Scheduled | yes (cards/20261204-1430.png) |
 
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 
 ## Do not repeat
+- OpenAI frontier demand research (3.5x), Claude Design moved into Claude (4 Dec, 13:00 run). Skipped: MiniMax M4, MAI Transcribe 2.5, Gemini API mid-chat system instructions (leads only, not confirmed)
 - NVIDIA Nemotron 3.5 Super VL Indic boost, 'test models on boring work' hot take (4 Dec, 10:00 run). Skipped: Gemini 4 Neon in AI Mode and Anthropic Terraform provider (leads only, not confirmed)
 - Qwen4-35B-A3B open release, small open model vs frontier subscription hot take (4 Dec, 07:00 run). Skipped unconfirmed: DeepSeek may stop open-sourcing (Bloomberg, not confirmed), OpenAI revenue vs target (leads only)
 - Claude Personal Finance beta, OpenAI alignment measurement post (3 Dec, 19:00 run)
