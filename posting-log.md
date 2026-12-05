@@ -116,8 +116,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-05 | 14:30 UK | News | PERPLEXITY: fended off AI-run attack on Bedrock account, model keys take | techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens | c051f5f1-f593-4656-aa18-d4c871dfc398 | Scheduled | yes |
 | 2026-12-05 | 16:31 UK | News | OPENAI: Friar says ChatGPT ads $3B annualised run rate from $2B, one Cyber Monday, wait for a normal week take | techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b | 01210f5f-8d41-4348-8217-5e5ce4bf875a | Scheduled | yes (cards/20261205-1630.png) |
 | 2026-12-05 | 17:31 UK | Opinion | Hot take: GPT-6.2 launch billing mistake (limits 40% faster Astra, 25% Sol), show real price day one | techcrunch.com (quotes Tibo Sottiaux on X) | 0b262e4a-9c52-4117-9307-3c95663c2a97 | Scheduled | no |
+| 2026-12-05 | 19:31 UK | News | ANTHROPIC + OPENAI: joint statement, weaknesses in some internet cryptography, post-quantum migration by early 2027, rivals co-signing take | anthropic.com/news/joint-statement-cryptography | 566aaa56-3cdf-41e4-8436-1fb748236d1b | Scheduled | yes |
+| 2026-12-05 | 20:31 UK | News | PEBBLE: Index 01 $75 voice ring, ChatGPT/Claude as agent, button-press design take | techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips | c066130a-9ac0-4444-9405-505dc78a1b62 | Scheduled | yes |
 
 ## Do not repeat
+- Anthropic/OpenAI joint cryptography statement, Pebble Index 01 ring (5 Dec, 19:00 run). Skipped: YouTube AI music payouts (TechCrunch headline only, search contradicted it), Huang Senate story (political)
 - OpenAI ads $3B run rate (Friar), GPT-6.2 billing mistake hot take (5 Dec, 16:00 run). Skipped: Nvidia/Huang Senate story (political), OpenAI $50B revenue (WSJ via TechCrunch, folded in as source)
 - OpenAI/Apollo evaluator access dispute, Perplexity AI-run attack (5 Dec, 13:00 run). Times logged as UTC 13:30 and 14:30 (UK = UTC). Apify not tried. Skipped: Ash physical AI model (HF page not reachable), NVIDIA energy efficiency (page 404)
 - Gemini API mid-conversation instructions, Ai2 Molmo 3 (5 Dec, 10:00 run). Apify not tried (failed last run), swept official sites. Skipped: Ash physical AI model (HF, not checked), Mistral Crash Dynamics (already posted as Crashtral)
