@@ -182,3 +182,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Published today (9): 07:31, 08:31, 10:31, 11:31, 13:31, 14:31, 16:31, 17:31, 19:31 UTC. Scheduled (1): Qwen4 day-0 hot take 20:31. Failed: none.
 - Numbers: Blotato analytics null; scraper returned mock rows only for @AIMasteryGuy and replies to it. Nothing recorded.
 - Real comments on our posts: none.
+
+## Status check 2026-12-05, 19:45 UTC
+- Published today (9): 07:31, 08:31, 10:30, 11:30, 13:30, 14:30, 16:31, 17:31, 19:31 UTC. Scheduled (1): Pebble Index 01 ring 20:31. Failed: none.
+- Numbers: Blotato analytics null. Scraper blocked all day by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
