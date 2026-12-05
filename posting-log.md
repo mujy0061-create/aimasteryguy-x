@@ -110,8 +110,11 @@ Source reply: OpenAI and Google announcement links.
 Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscriptionType: None`), so posts are capped at 280 characters.
 | 2026-12-05 | 07:31 UK | News | GOOGLE: MedGemma 2 open health model (26B/E4B), take on local open models | blog.google/.../medgemma-2 | 82f2ad41-9e76-45a1-8090-a4c744de7df6 | Scheduled | yes |
 | 2026-12-05 | 08:31 UK | News | GOOGLE LABS: Pillowfort game canvas, prototype take | blog.google/.../try-pillowfort | 92d1e4e1-9eb7-4f4c-9ab0-281c2000f464 | Scheduled | yes |
+| 2026-12-05 | 10:30 UK | News | GEMINI API: mid-conversation system instructions and tools keep prompt cache (public preview), agent builders take | blog.google/.../gemini-api-mid-conversation-updates | 92f10a5a-d9aa-4686-8fda-235c64e18b24 | Scheduled | yes |
+| 2026-12-05 | 11:30 UK | News | AI2: Molmo 3 open 4B/8B vision model with 3D skills, depth 83 vs 62 self-reported, want independent numbers | huggingface.co/blog/allenai/molmo3 | 8a520466-000e-4d34-89b1-37f67b4aa49a | Scheduled | yes |
 
 ## Do not repeat
+- Gemini API mid-conversation instructions, Ai2 Molmo 3 (5 Dec, 10:00 run). Apify not tried (failed last run), swept official sites. Skipped: Ash physical AI model (HF, not checked), Mistral Crash Dynamics (already posted as Crashtral)
 - Google MedGemma 2, Google Labs Pillowfort (5 Dec, 07:00 run). Apify scraper failed (unpaid invoices), swept official sites instead. Skipped: OpenAI/Salesforce partnership (no source page found), Gemini API mid-chat instructions
 - Mistral Clipstral forest-clearing search, 'day-0 support is the open-model moat' hot take (4 Dec, 19:00 run). Skipped: Claude sidebar redesign (lead only), NVIDIA Cosmos checkpoints
 - OpenAI frontier demand research (3.5x), Claude Design moved into Claude (4 Dec, 13:00 run). Skipped: MiniMax M4, MAI Transcribe 2.5, Gemini API mid-chat system instructions (leads only, not confirmed)
