@@ -118,8 +118,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-05 | 17:31 UK | Opinion | Hot take: GPT-6.2 launch billing mistake (limits 40% faster Astra, 25% Sol), show real price day one | techcrunch.com (quotes Tibo Sottiaux on X) | 0b262e4a-9c52-4117-9307-3c95663c2a97 | Scheduled | no |
 | 2026-12-05 | 19:31 UK | News | ANTHROPIC + OPENAI: joint statement, weaknesses in some internet cryptography, post-quantum migration by early 2027, rivals co-signing take | anthropic.com/news/joint-statement-cryptography | 566aaa56-3cdf-41e4-8436-1fb748236d1b | Scheduled | yes |
 | 2026-12-05 | 20:31 UK | News | PEBBLE: Index 01 $75 voice ring, ChatGPT/Claude as agent, button-press design take | techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips | c066130a-9ac0-4444-9405-505dc78a1b62 | Scheduled | yes |
+| 2026-12-06 | 07:31 UK | News | YOUTUBE: fully AI tracks cut from music subscription payouts, voice-copy finder tool, 'right line' take | techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts | 117cff31-d2e0-4a35-b0b8-40b37204a487 | Scheduled | yes (cards/20261206-0730.png) |
+| 2026-12-06 | 08:31 UK | Opinion | Hot take: stop switching to newest AI model weekly, test same 5 tasks for a month | none (opinion) | 0edefb7b-58f7-4fae-9cac-7daa3ccf03ad | Scheduled | no |
 
 ## Do not repeat
+- YouTube fully-AI tracks cut from payouts, 'stop chasing the newest model' hot take (6 Dec, 07:00 run). Quiet Sunday, Apify not tried. Skipped: Ash physical AI model (HF, not checked)
 - Anthropic/OpenAI joint cryptography statement, Pebble Index 01 ring (5 Dec, 19:00 run). Skipped: YouTube AI music payouts (TechCrunch headline only, search contradicted it), Huang Senate story (political)
 - OpenAI ads $3B run rate (Friar), GPT-6.2 billing mistake hot take (5 Dec, 16:00 run). Skipped: Nvidia/Huang Senate story (political), OpenAI $50B revenue (WSJ via TechCrunch, folded in as source)
 - OpenAI/Apollo evaluator access dispute, Perplexity AI-run attack (5 Dec, 13:00 run). Times logged as UTC 13:30 and 14:30 (UK = UTC). Apify not tried. Skipped: Ash physical AI model (HF page not reachable), NVIDIA energy efficiency (page 404)
