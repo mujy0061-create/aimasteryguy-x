@@ -126,8 +126,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-06 | 14:31 UK | Opinion | Hot take: most 'AI agent' demos are workflows with a chat box | none (opinion) | da976aaa-cfe6-40d0-bdb8-4c925fc8ba64 | Scheduled | no |
 | 2026-12-06 | 16:31 UK | News | ANTHROPIC: Kaplan replies to OpenAI pretraining-loss pacing idea, GPT-4.5 vs o3 (137 vs 149), measure capability take | anthropic.com/research/measuring-capabilities-pacing-frontier | e3d96b3c-2d23-4375-8913-650802b86242 | Scheduled | yes |
 | 2026-12-06 | 17:31 UK | News | TSMC: extra $100B Arizona, total $265B, chips and power are the limit take | techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips | e20db4b1-6a1d-4279-b008-c0b35306fd53 | Scheduled | yes |
+| 2026-12-06 | 19:31 UK | News | PANGRAM: CEO says AI detector not infallible, mixed text weak spot, Caine Prize story flagged, 'clue not verdict' take | techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible (reply) | 9de6546b-5acf-465f-8755-d929b91c98f4 | Scheduled | yes (cards/20261206-1930.png) |
+| 2026-12-06 | 20:31 UK | Opinion | Hot take: prompt AI with job, audience, what good looks like, one example, not a search box | none (opinion) | 1311b739-35ba-4407-a1e7-3c9f78d6ba92 | Scheduled | no |
 
 ## Do not repeat
+- Pangram AI detector CEO caveat, 'prompt with job/audience/example' hot take (6 Dec, 19:00 run). Quiet Sunday evening, Apify not tried; official pages had nothing new
 - Anthropic Kaplan on pacing frontier by pretraining loss, TSMC extra $100B Arizona (6 Dec, 16:00 run). Quiet Sunday; skipped Nvidia/Huang probe stories.
 - OpenAI/Salesforce ChatGPT plugin beta, 'agents should ask before changing records' opinion (6 Dec, 10:00 run). Quiet Sunday, Apify not tried; Google/Anthropic pages had nothing new
 - YouTube fully-AI tracks cut from payouts, 'stop chasing the newest model' hot take (6 Dec, 07:00 run). Quiet Sunday, Apify not tried. Skipped: Ash physical AI model (HF, not checked)
