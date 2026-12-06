@@ -122,6 +122,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-06 | 08:31 UK | Opinion | Hot take: stop switching to newest AI model weekly, test same 5 tasks for a month | none (opinion) | 0edefb7b-58f7-4fae-9cac-7daa3ccf03ad | Scheduled | no |
 | 2026-12-06 | 10:31 UK | News | OPENAI: ChatGPT Salesforce plugin beta (Marketing/Revenue Cloud), approval-step take | openai.com/index/expanding-our-salesforce-partnership/ | 7efc5e02-9ab9-4092-bc42-6ddf77fae0dc | Scheduled | yes |
 | 2026-12-06 | 11:31 UK | Opinion | Unpopular opinion: agent that asks before changing things beats one 10% faster | none (opinion) | 22027c75-4693-4916-9125-cba2a2f63439 | Scheduled | no |
+| 2026-12-06 | 14:31 UK | News | FBI PSA: autonomous AI attack tools (ARTEX) vs governments/critical infrastructure, 7,596 of 8,427 consoles after takedown, 'takedown doesn't undo release' take | thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html | 29af6123-0670-4013-8c21-5e09cfcaf836 | Scheduled | yes (cards/20261206-1330.png) |
+| 2026-12-06 | 15:31 UK | Opinion | Hot take: most 'AI agent' demos are workflows with a chat box | none (opinion) | da976aaa-cfe6-40d0-bdb8-4c925fc8ba64 | Scheduled | no |
 
 ## Do not repeat
 - OpenAI/Salesforce ChatGPT plugin beta, 'agents should ask before changing records' opinion (6 Dec, 10:00 run). Quiet Sunday, Apify not tried; Google/Anthropic pages had nothing new
@@ -132,6 +134,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Gemini API mid-conversation instructions, Ai2 Molmo 3 (5 Dec, 10:00 run). Apify not tried (failed last run), swept official sites. Skipped: Ash physical AI model (HF, not checked), Mistral Crash Dynamics (already posted as Crashtral)
 - Google MedGemma 2, Google Labs Pillowfort (5 Dec, 07:00 run). Apify scraper failed (unpaid invoices), swept official sites instead. Skipped: OpenAI/Salesforce partnership (no source page found), Gemini API mid-chat instructions
 - Mistral Clipstral forest-clearing search, 'day-0 support is the open-model moat' hot take (4 Dec, 19:00 run). Skipped: Claude sidebar redesign (lead only), NVIDIA Cosmos checkpoints
+- FBI PSA on ARTEX autonomous AI attack tools, 'agent vs workflow' hot take (6 Dec, 13:00 run). Quiet weekend, no frontier launches; Apify blocked by billing
 - OpenAI frontier demand research (3.5x), Claude Design moved into Claude (4 Dec, 13:00 run). Skipped: MiniMax M4, MAI Transcribe 2.5, Gemini API mid-chat system instructions (leads only, not confirmed)
 - NVIDIA Nemotron 3.5 Super VL Indic boost, 'test models on boring work' hot take (4 Dec, 10:00 run). Skipped: Gemini 4 Neon in AI Mode and Anthropic Terraform provider (leads only, not confirmed)
 - Qwen4-35B-A3B open release, small open model vs frontier subscription hot take (4 Dec, 07:00 run). Skipped unconfirmed: DeepSeek may stop open-sourcing (Bloomberg, not confirmed), OpenAI revenue vs target (leads only)
