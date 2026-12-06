@@ -122,8 +122,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-06 | 08:31 UK | Opinion | Hot take: stop switching to newest AI model weekly, test same 5 tasks for a month | none (opinion) | 0edefb7b-58f7-4fae-9cac-7daa3ccf03ad | Scheduled | no |
 | 2026-12-06 | 10:31 UK | News | OPENAI: ChatGPT Salesforce plugin beta (Marketing/Revenue Cloud), approval-step take | openai.com/index/expanding-our-salesforce-partnership/ | 7efc5e02-9ab9-4092-bc42-6ddf77fae0dc | Scheduled | yes |
 | 2026-12-06 | 11:31 UK | Opinion | Unpopular opinion: agent that asks before changing things beats one 10% faster | none (opinion) | 22027c75-4693-4916-9125-cba2a2f63439 | Scheduled | no |
-| 2026-12-06 | 14:31 UK | News | FBI PSA: autonomous AI attack tools (ARTEX) vs governments/critical infrastructure, 7,596 of 8,427 consoles after takedown, 'takedown doesn't undo release' take | thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html | 29af6123-0670-4013-8c21-5e09cfcaf836 | Scheduled | yes (cards/20261206-1330.png) |
-| 2026-12-06 | 15:31 UK | Opinion | Hot take: most 'AI agent' demos are workflows with a chat box | none (opinion) | da976aaa-cfe6-40d0-bdb8-4c925fc8ba64 | Scheduled | no |
+| 2026-12-06 | 13:31 UK | News | FBI PSA: autonomous AI attack tools (ARTEX) vs governments/critical infrastructure, 7,596 of 8,427 consoles after takedown, 'takedown doesn't undo release' take | thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html | 29af6123-0670-4013-8c21-5e09cfcaf836 | Scheduled | yes (cards/20261206-1330.png) |
+| 2026-12-06 | 14:31 UK | Opinion | Hot take: most 'AI agent' demos are workflows with a chat box | none (opinion) | da976aaa-cfe6-40d0-bdb8-4c925fc8ba64 | Scheduled | no |
 
 ## Do not repeat
 - OpenAI/Salesforce ChatGPT plugin beta, 'agents should ask before changing records' opinion (6 Dec, 10:00 run). Quiet Sunday, Apify not tried; Google/Anthropic pages had nothing new
