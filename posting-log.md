@@ -130,6 +130,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-06 | 20:31 UK | Opinion | Hot take: prompt AI with job, audience, what good looks like, one example, not a search box | none (opinion) | 1311b739-35ba-4407-a1e7-3c9f78d6ba92 | Scheduled | no |
 | 2026-12-07 | 07:35 UK | News | ANYTHING: AI app builder shutting down, editor closes 11 Dec, hosting ends 4 Jan, export your code take | techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down... (reply) | e99a56e5-6cfa-45f0-919a-62156873fffa | Scheduled | yes (cards/20261207-0735.png) |
 | 2026-12-07 | 08:35 UK | News | AMAZON: Ergo 1.1T open-weight model for coding agents, 400+ tok/s claim, no benchmarks, wait for independent scores take | techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo... (reply) | 406731b6-ff34-49d0-aebd-da7e714e0c75 | Scheduled | yes (cards/20261207-0835.png) |
+| 2026-12-07 | 10:31 UK | News | OPENAI: usage study, frontier-model requests per business user 3.5x Apr to Nov, benchmark gains 0.34 correlation, 'people pick what feels better at their job' take | openai.com/index/the-demand-for-frontier-intelligence/ (reply) | 89e0492a-e522-4d0e-801d-a7f33ae7979d | Scheduled | yes (cards/20261207-1030.png) |
+| 2026-12-07 | 11:31 UK | Opinion | Hot take: AI that says 'I'm not sure' beats one confident and wrong 10% | none (opinion) | 9b52c56b-5a11-4e80-aabb-6f0798026682 | Scheduled | no |
 
 ## Do not repeat
 - Anything AI app builder shutdown, Amazon Ergo open-weight model (7 Dec, 07:00 run). Skipped: Apify scraper blocked by billing, so sweep used TechCrunch and web search only
@@ -149,6 +151,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Qwen4-35B-A3B open release, small open model vs frontier subscription hot take (4 Dec, 07:00 run). Skipped unconfirmed: DeepSeek may stop open-sourcing (Bloomberg, not confirmed), OpenAI revenue vs target (leads only)
 - This week in AI thread, OpenAI Foundation Frontier for All $100M (4 Dec, 16:00 run). Skipped unconfirmed: DeepSeek open-weight safety (Bloomberg), OpenAI revenue (WSJ), MedGemma 2 left for later
 - Claude Personal Finance beta, OpenAI alignment measurement post (3 Dec, 19:00 run)
+- OpenAI frontier intelligence demand study, 'I'm not sure' AI hot take (7 Dec, 10:00 run)
 - Claude on Apple Watch, Mistral Crashtral crash physics model (3 Dec, 16:00 run)
 - Resource list 3 Dec: Jan, Upscayl, OpenCode, Ollama (do not list again before 17 Dec); Claude on-prem via AWS AI Factories (3 Dec, 13:00 run)
 - Mistral AI output marking/detection, Cloudflare CEO quote on post-quantum warning (3 Dec, 10:00 run)
