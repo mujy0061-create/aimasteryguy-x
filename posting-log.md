@@ -132,8 +132,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-07 | 08:35 UK | News | AMAZON: Ergo 1.1T open-weight model for coding agents, 400+ tok/s claim, no benchmarks, wait for independent scores take | techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo... (reply) | 406731b6-ff34-49d0-aebd-da7e714e0c75 | Scheduled | yes (cards/20261207-0835.png) |
 | 2026-12-07 | 10:31 UK | News | OPENAI: usage study, frontier-model requests per business user 3.5x Apr to Nov, benchmark gains 0.34 correlation, 'people pick what feels better at their job' take | openai.com/index/the-demand-for-frontier-intelligence/ (reply) | 89e0492a-e522-4d0e-801d-a7f33ae7979d | Scheduled | yes (cards/20261207-1030.png) |
 | 2026-12-07 | 11:31 UK | Opinion | Hot take: AI that says 'I'm not sure' beats one confident and wrong 10% | none (opinion) | 9b52c56b-5a11-4e80-aabb-6f0798026682 | Scheduled | no |
+| 2026-12-07 | 13:31 UK | Opinion | Hot take: talking to AI (voice brain dump) beats typing a careful prompt | none (opinion) | e69f2f6f-6c50-4186-a3e1-bf0073b5b3c5 | Scheduled | no |
+| 2026-12-07 | 14:31 UK | Opinion | Hot take: AI summary is for deciding whether to read, not replacing the reading | none (opinion) | 941912e5-b6fe-4f13-88e5-65f0a53e645f | Scheduled | no |
 
 ## Do not repeat
+- 'Voice beats typing' and 'AI summary is not the reading' hot takes (7 Dec, 13:00 run). Quiet Monday, Apify blocked by billing. Skipped: DeepSeek open-weight risk policy (only secondary reports, SCMP 403, deepseek.com page had no policy, so unconfirmed), Googlebook Dec update (not AI)
 - Anything AI app builder shutdown, Amazon Ergo open-weight model (7 Dec, 07:00 run). Skipped: Apify scraper blocked by billing, so sweep used TechCrunch and web search only
 - Pangram AI detector CEO caveat, 'prompt with job/audience/example' hot take (6 Dec, 19:00 run). Quiet Sunday evening, Apify not tried; official pages had nothing new
 - Anthropic Kaplan on pacing frontier by pretraining loss, TSMC extra $100B Arizona (6 Dec, 16:00 run). Quiet Sunday; skipped Nvidia/Huang probe stories.
