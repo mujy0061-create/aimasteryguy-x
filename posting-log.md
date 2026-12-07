@@ -136,8 +136,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-07 | 14:31 UK | Opinion | Hot take: AI summary is for deciding whether to read, not replacing the reading | none (opinion) | 941912e5-b6fe-4f13-88e5-65f0a53e645f | Scheduled | no |
 | 2026-12-07 | 16:31 UK | News | COHERE: Transcribe 2 open-source 2B + 450M nano, tops OpenASR claim, 'wait for independent scores' take | techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/ | 8fe8f3d4-0971-4b1c-be8e-094883d0274a | Scheduled | yes |
 | 2026-12-07 | 17:31 UK | Opinion | Hot take: if you can't check an AI answer in 30 seconds, don't use it for that job | none (opinion) | 4ea8f542-7fb7-4b4f-b617-53d6176def0f | Scheduled | no |
+| 2026-12-07 | 19:31 UK | News | OPENAI: WSJ reports ~$50B annualised revenue flat, users not upgrading take | techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ | c550877a-5890-423f-b35b-8bc9268eccbe | Scheduled | yes |
+| 2026-12-07 | 20:31 UK | Opinion | Hot take: ask AI to interview you first (five questions) | none | ea1e1e22-7b80-4ed9-92ce-a726ae377ca8 | Scheduled | no |
 
 ## Do not repeat
+- OpenAI ~$50B revenue flat (WSJ via TechCrunch), 'ask AI to interview you first' hot take (7 Dec, 19:00 run)
 - Cohere Transcribe 2 + nano, 'check an AI answer in 30 seconds' hot take (7 Dec, 16:00 run). Skipped: OpenAI school-shooting lawsuit (sensitive), Tesla/SpaceX (not AI). Apify not tried
 - 'Voice beats typing' and 'AI summary is not the reading' hot takes (7 Dec, 13:00 run). Quiet Monday, Apify blocked by billing. Skipped: DeepSeek open-weight risk policy (only secondary reports, SCMP 403, deepseek.com page had no policy, so unconfirmed), Googlebook Dec update (not AI)
 - Anything AI app builder shutdown, Amazon Ergo open-weight model (7 Dec, 07:00 run). Skipped: Apify scraper blocked by billing, so sweep used TechCrunch and web search only
