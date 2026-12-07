@@ -221,3 +221,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Published today (9): 07:31, 08:31, 10:31, 11:31, 13:31, 14:31, 16:31, 17:31, 19:31 UTC. Scheduled (1): prompting hot take 20:31. Failed: none.
 - Numbers: Blotato analytics null. Scraper blocked by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
 - Weekly review not written: there are no real numbers this week (analytics null, scraper blocked since 1 Dec), so any "best pillar" claim would be a guess.
+
+## Status check 2026-12-07, 19:45 UTC
+- Published today (9): 07:35, 08:35, 10:31, 11:31, 13:31, 14:31, 16:31, 17:31, 19:31 UTC. Scheduled (1): interview-first hot take 20:31. Failed: none.
+- Numbers: Blotato analytics null. Scraper blocked by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
+- Weekly review (Sunday) was skipped on 6 Dec for lack of real numbers; still none.
