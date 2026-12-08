@@ -140,8 +140,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-07 | 20:31 UK | Opinion | Hot take: ask AI to interview you first (five questions) | none | ea1e1e22-7b80-4ed9-92ce-a726ae377ca8 | Scheduled | no |
 | 2026-12-08 | 07:30 UK | News | SUNO: CEO wants human-input label (one prompt = little, several = some), 80% custom mode, 'prompt count is a weak test' take | techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/ (reply) | 29e847ca-c108-4a8a-b496-bbced47605c9 | Scheduled | yes |
 | 2026-12-08 | 08:30 UK | Opinion | Hot take: best AI writing use is cutting 30%, not adding | none (opinion) | 4f491fac-c914-46b6-bf82-d94086109248 | Scheduled | no |
+| 2026-12-08 | 10:33 UK | News | AGENTS: Instinct agent orders DoorDash by text, Uber CFO 500 of 320M used an agent, 'trust is the hard part' take | techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/ (reply) | 39ee3909-bdb0-4e82-afb9-cc9d09dead35 | Scheduled | yes (cards/20261208-1030.png) |
+| 2026-12-08 | 11:33 UK | Opinion | Hot take: AI memory needs a delete button as obvious as send | none (opinion) | e53bf950-d54b-4291-94bd-32f4190bc4a6 | Scheduled | no |
 
 ## Do not repeat
+- Instinct + DoorDash agent ordering, 'AI memory needs a delete button' hot take (8 Dec, 10:00 run). Apify blocked by billing; skipped Nvidia/Beijing regulators and school-shooting lawsuit stories (political/sensitive)
 - OpenAI ~$50B revenue flat (WSJ via TechCrunch), 'ask AI to interview you first' hot take (7 Dec, 19:00 run)
 - Cohere Transcribe 2 + nano, 'check an AI answer in 30 seconds' hot take (7 Dec, 16:00 run). Skipped: OpenAI school-shooting lawsuit (sensitive), Tesla/SpaceX (not AI). Apify not tried
 - 'Voice beats typing' and 'AI summary is not the reading' hot takes (7 Dec, 13:00 run). Quiet Monday, Apify blocked by billing. Skipped: DeepSeek open-weight risk policy (only secondary reports, SCMP 403, deepseek.com page had no policy, so unconfirmed), Googlebook Dec update (not AI)
