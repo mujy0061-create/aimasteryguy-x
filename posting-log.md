@@ -138,6 +138,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-07 | 17:31 UK | Opinion | Hot take: if you can't check an AI answer in 30 seconds, don't use it for that job | none (opinion) | 4ea8f542-7fb7-4b4f-b617-53d6176def0f | Scheduled | no |
 | 2026-12-07 | 19:31 UK | News | OPENAI: WSJ reports ~$50B annualised revenue flat, users not upgrading take | techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ | c550877a-5890-423f-b35b-8bc9268eccbe | Scheduled | yes |
 | 2026-12-07 | 20:31 UK | Opinion | Hot take: ask AI to interview you first (five questions) | none | ea1e1e22-7b80-4ed9-92ce-a726ae377ca8 | Scheduled | no |
+| 2026-12-08 | 07:30 UK | News | SUNO: CEO wants human-input label (one prompt = little, several = some), 80% custom mode, 'prompt count is a weak test' take | techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/ (reply) | 29e847ca-c108-4a8a-b496-bbced47605c9 | Scheduled | yes |
+| 2026-12-08 | 08:30 UK | Opinion | Hot take: best AI writing use is cutting 30%, not adding | none (opinion) | 4f491fac-c914-46b6-bf82-d94086109248 | Scheduled | no |
 
 ## Do not repeat
 - OpenAI ~$50B revenue flat (WSJ via TechCrunch), 'ask AI to interview you first' hot take (7 Dec, 19:00 run)
@@ -166,6 +168,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Mistral AI output marking/detection, Cloudflare CEO quote on post-quantum warning (3 Dec, 10:00 run)
 - OpenAI models on Build (formerly Cursor), joint post-quantum cryptography statement (3 Dec, 07:00 run)
 - Google Gemini 4 Live + Live Translate, Anthropic wellbeing study (2 Dec, 19:00 run)
+- Suno human-input label, 'AI for cutting drafts' hot take (8 Dec, 07:00 run)
 - OpenAI Dots included in all paid plans worldwide, Claude/Garvan Institute medicine research hot take (2 Dec, 16:00 run)
 - OpenAI ChatGPT gift cards, Codex City Farmers robot arm (2 Dec, 13:00 run)
 - NVIDIA Nemotron 4 Super, Z.AI GLM-5.4 (2 Dec, 10:00 run)
