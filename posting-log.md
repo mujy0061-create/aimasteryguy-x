@@ -144,8 +144,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-08 | 11:33 UK | Opinion | Hot take: AI memory needs a delete button as obvious as send | none (opinion) | e53bf950-d54b-4291-94bd-32f4190bc4a6 | Scheduled | no |
 | 2026-12-08 | 13:30 UTC | Resource list | TOOL LIST thread: 3 tools for running AI on your own machine (LM Studio, Open WebUI, ComfyUI) | lmstudio.ai, openwebui.com, comfy.org (replies) | b7a5a6c1-3ed0-4ac9-90d7-29264b97d7f3 | Scheduled | yes (cards/20261208-1330.png) |
 | 2026-12-08 | 14:30 UTC | Opinion | Hot take: ask AI 'strongest argument against this' not 'is this good?' | none | f0af2cd2-a322-4fcc-995b-d1b4b883d5b8 | Scheduled | no |
+| 2026-12-08 | 19:25 UTC | News | GOOGLE: Nano Banana 3 splits an image into layers; take: pro feature image AI was missing | techcrunch.com/2026/12/08 (Nano Banana 3) | f93a17c4-3f16-4368-bcea-cad73d00d619 | Scheduled | yes (cards/20261208-1925.png) |
+| 2026-12-08 | 21:05 UTC | News | ROBLOX: Build AI game maker live in US, 1.3M players 300k+ games; take: quality not count | techcrunch.com/2026/12/08 (Roblox Build) | 98b80866-431d-4671-9ba7-13e6bbb8cfa0 | Scheduled | yes (cards/20261208-2105.png) |
 
 ## Do not repeat
+- Google Nano Banana 3 layers, Roblox Build US launch (8 Dec, 19:00 run). Skipped: NYT v SpaceXAI lawsuit, Nvidia GPU diversion charges (legal/political), Canva Cora, Nothing earbuds
 - Resource list 8 Dec: LM Studio, Open WebUI, ComfyUI (do not list again before 22 Dec); 'ask AI for the strongest argument against' hot take (8 Dec, 13:00 run). Quiet day: Apify blocked, official sites had nothing new but Millennium/OpenAI (page 404)
 - Instinct + DoorDash agent ordering, 'AI memory needs a delete button' hot take (8 Dec, 10:00 run). Apify blocked by billing; skipped Nvidia/Beijing regulators and school-shooting lawsuit stories (political/sensitive)
 - OpenAI ~$50B revenue flat (WSJ via TechCrunch), 'ask AI to interview you first' hot take (7 Dec, 19:00 run)
