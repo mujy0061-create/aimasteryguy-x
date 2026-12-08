@@ -241,3 +241,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 
 ## Review history
 - 2026-12-08: followers unknown, posts unknown, replies sent unknown, best item none. Scraper blocked (Apify invoice), so no review possible. Main change: pay the Apify invoice.
+
+## Status check 2026-12-08, 20:15 UTC
+- Published today (7 so far): 07:30, 08:30, 10:33, 11:33, 13:30, 14:30, 19:25 UTC. Scheduled (1): ROBLOX Build 21:05. Failed: none. (Blotato also lists two unrelated TikTok/Instagram schedules for another account at 21:00, ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper blocked by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
+- Real comments on our posts: unknown (scraper blocked).
