@@ -71,3 +71,14 @@ Across all 1,102 posts:
 - Mix per day: 3 news with a take (with card), 1 quote post of an official announcement, 1 tool tip or tool stack, 1 funny or surprising AI screenshot (real), 1 opinion, 1 "we tried it" when there's a real test (otherwise another news post). Friday: the roundup thread replaces one slot.
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
+
+## Daily lessons (auto-updated 2026-12-08)
+No measured data since 1 Dec (Apify billing block, Blotato analytics null), so no new evidence-based lessons. Fall back on the 30 Nov teardown above.
+
+### Posts: do more / do less
+- Do more: short posts under 280 characters with a take in the last line (30 Nov teardown, 1,102 posts).
+- Do less: padding. Post fewer rather than near-duplicates (X treats them as spam).
+
+### Replies: do more / do less
+- Do more: one sharp line within 10 to 20 minutes of a big account's post (30 Nov teardown).
+- Do less: links in replies, long replies.
