@@ -146,6 +146,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-08 | 14:30 UTC | Opinion | Hot take: ask AI 'strongest argument against this' not 'is this good?' | none | f0af2cd2-a322-4fcc-995b-d1b4b883d5b8 | Scheduled | no |
 | 2026-12-08 | 19:25 UTC | News | GOOGLE: Nano Banana 3 splits an image into layers; take: pro feature image AI was missing | techcrunch.com/2026/12/08 (Nano Banana 3) | f93a17c4-3f16-4368-bcea-cad73d00d619 | Scheduled | yes (cards/20261208-1925.png) |
 | 2026-12-08 | 21:05 UTC | News | ROBLOX: Build AI game maker live in US, 1.3M players 300k+ games; take: quality not count | techcrunch.com/2026/12/08 (Roblox Build) | 98b80866-431d-4671-9ba7-13e6bbb8cfa0 | Scheduled | yes (cards/20261208-2105.png) |
+| 2026-12-09 | 09:30 UTC | News | ANTHROPIC: Claude banned from research into breaking widely used encryption, all users incl. Cyber Verification Program; take: sensible, may block harmless maths | techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/ (reply) | bc2587a6-83fa-472a-864c-075c242dd762 | Scheduled | yes (cards/20261209-0930.png) |
+| 2026-12-09 | 11:10 UTC | News | MICROSOFT: Brad Smith says AI evading human control, wants legal limits and government testing; Nadella post; take: will Microsoft lobby for it | techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/ (reply) | 76181274-9915-43ed-a932-f5c983d041b7 | Scheduled | yes (cards/20261209-1110.png) |
 
 ## Do not repeat
 - Google Nano Banana 3 layers, Roblox Build US launch (8 Dec, 19:00 run). Skipped: NYT v SpaceXAI lawsuit, Nvidia GPU diversion charges (legal/political), Canva Cora, Nothing earbuds
@@ -192,6 +194,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - NVIDIA Nemotron 3.5 Super VL browser-agent demo (30 Nov)
 - Claude Projects beta (30 Nov), OpenAI human-control principles (30 Nov), Higgsfield Editing Room (30 Nov)
 - Anthropic lattice cryptography papers (1 Dec), Runway 17 Dec webinar (1 Dec)
+- Anthropic encryption-research ban, Microsoft/Brad Smith AI legal limits (9 Dec)
 - Also posted 30 Nov: Claude Haiku 5.5 tip, Anthropic IPO closed 20 Nov
 
 
