@@ -156,8 +156,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-10 | 11:10 UTC | News | RESEARCH: Citadel Securities/Ramp, token spend flat since July despite 89% more consumption, price per token -47%; take: cheaper AI not more revenue | techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/ (reply) | ffe1001d-b486-436a-bdf0-8eb4fc5fe629 | Scheduled | yes (cards/20261210-1110.png) |
 | 2026-12-10 | 14:31 | Resource list | 4 free open-source tools that turn speech into text (Whisper, whisper.cpp, faster-whisper, Buzz) + 4 reply items with GitHub links | official GitHub repos | 482b91d4-5049-488d-95e3-65dff8c505b2 | scheduled | yes |
 | 2026-12-10 | 16:11 | News+take | OPENAI: avg electricity per query -27%, data-centre water -49% Mar to Jul | openai.com/index/how-much-water-and-electricity-does-ai-use | d8555aae-1ca1-4494-9793-cd1041c6e83e | scheduled | yes |
+| 2026-12-10 | 19:31 UTC | News | GOOGLE: Gemini in Chrome applies saved skills automatically, per-skill toggle, reference files; take: writing-style skill first | techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/ (reply) | 9448153a-c379-44fe-a07b-b9886c925c82 | Scheduled | yes (cards/20261210-1930.png) |
+| 2026-12-10 | 21:11 UTC | News | ANTHROPIC: Nscale pauses Monarch data centre over financing, a third of first 1.38GW for Anthropic; take: build-out runs on loans as much as chips | techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/ (reply) | 2bad7912-7f67-4820-9b57-28a36de1dfe5 | Scheduled | yes (cards/20261210-2110.png) |
 
 ## Do not repeat
+- Gemini in Chrome auto-applied skills (10 Dec); Nscale Monarch data centre pause (10 Dec)
 - Resource list 10 Dec: Whisper, whisper.cpp, faster-whisper, Buzz (do not list again before 24 Dec); OpenAI energy/water per query study (10 Dec, 14:00 run). Skipped: Gemini Notebook/Elicit/Consensus free-tier list (pricing not confirmed), OpenAI critical-vulnerabilities page (404)
 - Apple top free iPhone apps 2026 (ChatGPT/Gemini), Citadel/Ramp token spend flat Jevons (10 Dec, 09:00 run). Skipped: Meta Muse in Messenger (maybe later), Nvidia Huang $1 salary, Hawley data centre bill (political)
 - Google Gemini Minis, Claude Explore page (9 Dec, 19:00 run)
