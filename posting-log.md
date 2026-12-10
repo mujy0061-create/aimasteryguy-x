@@ -154,8 +154,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-09 | 21:11 UTC | News | ANTHROPIC: Claude Explore page for company artifacts, beta, not EU/UK; take: team reuse beats public marketplace | techcrunch.com/2026/12/09/claudes-new-explore-page-... (reply) | 7a6e94f2-515a-4426-b642-c5fd1aeef30d | Scheduled | yes (cards/20261209-2115.png) |
 | 2026-12-10 | 09:32 UTC | News | APPLE: ChatGPT most downloaded free iPhone app US 2026, Gemini 10th to 2nd; take: chatbot gap closing | techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/ (reply) | 341b4c31-bbde-44b0-b572-95cc7f404770 | Scheduled | yes (cards/20261210-0935.png) |
 | 2026-12-10 | 11:10 UTC | News | RESEARCH: Citadel Securities/Ramp, token spend flat since July despite 89% more consumption, price per token -47%; take: cheaper AI not more revenue | techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/ (reply) | ffe1001d-b486-436a-bdf0-8eb4fc5fe629 | Scheduled | yes (cards/20261210-1110.png) |
+| 2026-12-10 | 14:31 | Resource list | 4 free open-source tools that turn speech into text (Whisper, whisper.cpp, faster-whisper, Buzz) + 4 reply items with GitHub links | official GitHub repos | 482b91d4-5049-488d-95e3-65dff8c505b2 | scheduled | yes |
+| 2026-12-10 | 16:11 | News+take | OPENAI: avg electricity per query -27%, data-centre water -49% Mar to Jul | openai.com/index/how-much-water-and-electricity-does-ai-use | d8555aae-1ca1-4494-9793-cd1041c6e83e | scheduled | yes |
 
 ## Do not repeat
+- Resource list 10 Dec: Whisper, whisper.cpp, faster-whisper, Buzz (do not list again before 24 Dec); OpenAI energy/water per query study (10 Dec, 14:00 run). Skipped: Gemini Notebook/Elicit/Consensus free-tier list (pricing not confirmed), OpenAI critical-vulnerabilities page (404)
 - Apple top free iPhone apps 2026 (ChatGPT/Gemini), Citadel/Ramp token spend flat Jevons (10 Dec, 09:00 run). Skipped: Meta Muse in Messenger (maybe later), Nvidia Huang $1 salary, Hawley data centre bill (political)
 - Google Gemini Minis, Claude Explore page (9 Dec, 19:00 run)
 - Google Nano Banana 3 layers, Roblox Build US launch (8 Dec, 19:00 run). Skipped: NYT v SpaceXAI lawsuit, Nvidia GPU diversion charges (legal/political), Canva Cora, Nothing earbuds
