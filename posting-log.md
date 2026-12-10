@@ -270,3 +270,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Published today (5 so far): 09:30, 11:10, 14:32, 16:12, 19:31 UTC. Scheduled (1): Claude Explore page 21:11. Failed: none. (Two TikTok/Instagram schedules for another account ignored.)
 - Numbers: Blotato analytics null. Scraper blocked by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
 - Real comments on our posts: unknown (scraper blocked).
+
+## Status check 2026-12-10, 20:15 UTC
+- Published today (5 so far): 09:32, 11:10, 14:31, 16:11, 19:31 UTC. Scheduled (1): Nscale/Anthropic data centre 21:11. Failed: none.
+- Numbers: Blotato analytics null. Scraper blocked by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
+- Real comments on our posts: unknown (scraper blocked).
