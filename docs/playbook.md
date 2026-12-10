@@ -72,7 +72,7 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-08)
+## Daily lessons (auto-updated 2026-12-10)
 No measured data since 1 Dec (Apify billing block, Blotato analytics null), so no new evidence-based lessons. Fall back on the 30 Nov teardown above.
 
 ### Posts: do more / do less

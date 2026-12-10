@@ -258,6 +258,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Weekly review (Sunday) was skipped on 6 Dec for lack of real numbers; still none.
 
 ## Review history
+- 2026-12-10: followers unknown, posts about 6 (views unknown), replies sent unknown, best item none. Scraper still blocked (Apify invoice). Main change: pay the Apify invoice.
 - 2026-12-09: followers unknown, posts about 6 (views unknown), replies sent unknown, best item none. Scraper still blocked (Apify invoice). Main change: pay the Apify invoice.
 - 2026-12-08: followers unknown, posts unknown, replies sent unknown, best item none. Scraper blocked (Apify invoice), so no review possible. Main change: pay the Apify invoice.
 
