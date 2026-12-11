@@ -162,8 +162,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-11 | 11:11 UTC | News | NEW: Sunflower AI email app, home tab shows less, multiple-choice drafted replies, Gmail only; take: showing less is the best idea | techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/ (reply) | 86264e22-76df-48c7-a0c8-14b866a9f43c | Scheduled | yes (cards/20261211-1115.png) |
 | 2026-12-11 | 14:31 UTC | This week thread | THIS WEEK IN AI 5 to 11 Dec, 5-item ranked thread (token spend flat, Nscale pause, Brad Smith limits, Apple top apps, OpenAI energy); take: money and trust were the story | TechCrunch/OpenAI links in thread | b01375e6-88a2-48a7-9656-90dd079667e5 | Scheduled | yes (cards/20261211-1430.png) |
 | 2026-12-11 | 16:11 UTC | Opinion | Hot take: pick one chatbot and one job for a month instead of switching tools | none (opinion) | ec4b1c51-78c6-452f-899e-fa1da4631a90 | Scheduled | no |
+| 2026-12-11 | 19:32 UTC | News | META: Muse for Small Business launches in Australia (drafts replies/posts, Xero/HubSpot/Adobe connectors, approval before publishing); take: approval-first is right default | about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/ (reply) | 2fed69ea-8190-434a-9977-b2c4494a44e5 | Scheduled | yes (cards/20261211-1935.png) |
+| 2026-12-11 | 21:12 UTC | Opinion | Hot take: agent that works after you close the app needs an auditable log, daily summary over clever agent | none (opinion) | 4456b003-e283-488b-a999-2780ef676ee4 | Scheduled | no |
 
 ## Do not repeat
+- Meta Muse for Small Business Australia, 'agent needs an audit log' hot take (11 Dec, 19:00 run). Sweep: TechCrunch headlines; skipped Huang Congress (political), Instinct standalone app (posted 8 Dec), Google engineer resignation
 - This week in AI thread 11 Dec (tokens flat, Nscale, Brad Smith, Apple apps, OpenAI energy); 'one chatbot one job' hot take (11 Dec, 14:00 run). Quiet sweep: no new stories since the 09:00 run
 - Conduct $100M ex-Palantir funding, Sunflower AI email app (11 Dec, 09:00 run). Skipped: Google engineer resignation (weapons/safety politics), Huang chip diversion (political)
 - Gemini in Chrome auto-applied skills (10 Dec); Nscale Monarch data centre pause (10 Dec)
