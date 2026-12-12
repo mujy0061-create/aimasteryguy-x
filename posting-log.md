@@ -166,8 +166,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-11 | 21:12 UTC | Opinion | Hot take: agent that works after you close the app needs an auditable log, daily summary over clever agent | none (opinion) | 4456b003-e283-488b-a999-2780ef676ee4 | Scheduled | no |
 | 2026-12-12 | 09:31 UTC | News | OPENAI: GPT-6.3 Astra, persistent mode hours-long tasks, $8/$40 unchanged, 1.5-point Terminal-Bench lead; take: long-run mode matters more | openai.com/index/introducing-gpt-6-3-astra/ (reply) | 9f44059f-3248-4afc-acac-28e7c1e2ef8e | Scheduled | yes (cards/20261212-0930.png) |
 | 2026-12-12 | 11:11 UTC | News | FUNDING: Karman Industries $320M at $1.6B, heat pumps for data-centre cooling; take: cooling is the unglamorous limit | techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/ (reply) | 0221663e-dfe9-4060-b890-2881f836f14f | Scheduled | yes (cards/20261212-1110.png) |
+| 2026-12-12 | 14:30 UTC | News | OPENAI: Mazda used Astra to design a crash can, nearly 2x energy absorption; take: honest write-up also reports drag increase | openai.com/index/mazda-openai-automotive-design-astra/ | 4faf2e86-2727-48f1-8a72-2f74561aa840 | Scheduled | yes |
+| 2026-12-12 | 16:10 UTC | News | OPENAI: Astra rebuilt protein structures from raw cryo-EM data, within 0.1 A on three samples; take: lab assistant, not replacement | openai.com/index/reconstructing-molecular-structures-with-ai/ | f51fe4f7-3d80-40fb-85b3-2f995e274ff0 | Scheduled | yes |
 
 ## Do not repeat
+- OpenAI x Mazda Astra crash can, OpenAI Astra cryo-EM protein structures (12 Dec, 14:00 run). Quiet sweep: Apify not tried; skipped Huang/nationalizing AI (political), Google engineer resignation, Instinct app (posted 8 Dec)
 - OpenAI GPT-6.3 Astra, Karman Industries $320M data-centre cooling (12 Dec, 09:00 run). Skipped: nationalizing AI (political), Huang Congress (political)
 - Meta Muse for Small Business Australia, 'agent needs an audit log' hot take (11 Dec, 19:00 run). Sweep: TechCrunch headlines; skipped Huang Congress (political), Instinct standalone app (posted 8 Dec), Google engineer resignation
 - This week in AI thread 11 Dec (tokens flat, Nscale, Brad Smith, Apple apps, OpenAI energy); 'one chatbot one job' hot take (11 Dec, 14:00 run). Quiet sweep: no new stories since the 09:00 run
