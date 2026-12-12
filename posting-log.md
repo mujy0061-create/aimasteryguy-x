@@ -164,8 +164,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-11 | 16:11 UTC | Opinion | Hot take: pick one chatbot and one job for a month instead of switching tools | none (opinion) | ec4b1c51-78c6-452f-899e-fa1da4631a90 | Scheduled | no |
 | 2026-12-11 | 19:32 UTC | News | META: Muse for Small Business launches in Australia (drafts replies/posts, Xero/HubSpot/Adobe connectors, approval before publishing); take: approval-first is right default | about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/ (reply) | 2fed69ea-8190-434a-9977-b2c4494a44e5 | Scheduled | yes (cards/20261211-1935.png) |
 | 2026-12-11 | 21:12 UTC | Opinion | Hot take: agent that works after you close the app needs an auditable log, daily summary over clever agent | none (opinion) | 4456b003-e283-488b-a999-2780ef676ee4 | Scheduled | no |
+| 2026-12-12 | 09:31 UTC | News | OPENAI: GPT-6.3 Astra, persistent mode hours-long tasks, $8/$40 unchanged, 1.5-point Terminal-Bench lead; take: long-run mode matters more | openai.com/index/introducing-gpt-6-3-astra/ (reply) | 9f44059f-3248-4afc-acac-28e7c1e2ef8e | Scheduled | yes (cards/20261212-0930.png) |
+| 2026-12-12 | 11:11 UTC | News | FUNDING: Karman Industries $320M at $1.6B, heat pumps for data-centre cooling; take: cooling is the unglamorous limit | techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/ (reply) | 0221663e-dfe9-4060-b890-2881f836f14f | Scheduled | yes (cards/20261212-1110.png) |
 
 ## Do not repeat
+- OpenAI GPT-6.3 Astra, Karman Industries $320M data-centre cooling (12 Dec, 09:00 run). Skipped: nationalizing AI (political), Huang Congress (political)
 - Meta Muse for Small Business Australia, 'agent needs an audit log' hot take (11 Dec, 19:00 run). Sweep: TechCrunch headlines; skipped Huang Congress (political), Instinct standalone app (posted 8 Dec), Google engineer resignation
 - This week in AI thread 11 Dec (tokens flat, Nscale, Brad Smith, Apple apps, OpenAI energy); 'one chatbot one job' hot take (11 Dec, 14:00 run). Quiet sweep: no new stories since the 09:00 run
 - Conduct $100M ex-Palantir funding, Sunflower AI email app (11 Dec, 09:00 run). Skipped: Google engineer resignation (weapons/safety politics), Huang chip diversion (political)
