@@ -72,11 +72,14 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-12)
-No measured data since 1 Dec (Apify billing block, Blotato analytics null), so no new evidence-based lessons. Fall back on the 30 Nov teardown above.
+## Daily lessons (auto-updated 2026-12-13)
+Still no engagement data for our own account (scraper returns 0 tweets for @AIMasteryGuy; Blotato analytics null). Lessons below are from the 30 Nov teardown plus one variety observation.
 
 ### Posts: do more / do less
 - Do more: short posts under 280 characters with a take in the last line (30 Nov teardown, 1,102 posts).
+- Do more: vary openers (question, number, how-to, news with a take); 13 Dec had 3 of 6 posts opening "Hot take:".
+- Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day (13 Dec posting log).
+- Do less: two posts on the same theme (e.g. agent safety) within a day; 13 Dec had undo and spend cap 5 hours apart.
 - Do less: padding. Post fewer rather than near-duplicates (X treats them as spam).
 
 ### Replies: do more / do less
