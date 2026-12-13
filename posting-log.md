@@ -170,8 +170,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-12 | 16:10 UTC | News | OPENAI: Astra rebuilt protein structures from raw cryo-EM data, within 0.1 A on three samples; take: lab assistant, not replacement | openai.com/index/reconstructing-molecular-structures-with-ai/ | f51fe4f7-3d80-40fb-85b3-2f995e274ff0 | Scheduled | yes |
 | 2026-12-12 | 19:32 UTC | News | OPENAI: WSJ reports missed most November revenue targets, enterprise 42% short, corporate +1% m/m; take: cheaper tokens not buying growth | techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/ (reply) | 701d9554-e968-4622-8424-0cc2a03b74a9 | Scheduled | yes (cards/20261212-1930.png) |
 | 2026-12-12 | 21:12 UTC | News | ANTHROPIC: risk report update, misalignment low (was very low), AI R&D risk uncertain (was low), pretraining delayed to January; take: worse rating takes honesty | anthropic.com/news/risk-report-updates (reply) | 46a3494a-37a0-426b-8a30-29a0f050b407 | Scheduled | yes (cards/20261212-2110.png) |
+| 2026-12-13 | 09:32 UTC | Opinion | Hot take: rewrite only the first and last lines of AI writing to sound human | own opinion | 8a96cf15-08c8-4b10-838e-7ba93699ac63 | Scheduled | no |
+| 2026-12-13 | 11:12 UTC | Opinion | Unpopular opinion: ask AI to quiz you instead of explain | own opinion | 853b6036-28db-41bb-b405-63399b524e33 | Scheduled | no |
 
 ## Do not repeat
+- 'Rewrite first and last lines' and 'AI quiz you, not explain' hot takes (13 Dec, 09:00 run). Quiet Sunday, no confirmed fresh news; skipped Google/Mercor pause (TechCrunch headline only, search found nothing), safety insiders lobbying (political). Apify not tried
 - OpenAI WSJ revenue slowdown, Anthropic risk report update (12 Dec, 19:00 run). Apify not tried; swept TechCrunch and Anthropic news. Skipped: ex-OpenAI/Anthropic safety insiders and Huang Congress (political)
 - OpenAI x Mazda Astra crash can, OpenAI Astra cryo-EM protein structures (12 Dec, 14:00 run). Quiet sweep: Apify not tried; skipped Huang/nationalizing AI (political), Google engineer resignation, Instinct app (posted 8 Dec)
 - OpenAI GPT-6.3 Astra, Karman Industries $320M data-centre cooling (12 Dec, 09:00 run). Skipped: nationalizing AI (political), Huang Congress (political)
