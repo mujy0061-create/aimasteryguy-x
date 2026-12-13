@@ -174,8 +174,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-13 | 11:12 UTC | Opinion | Unpopular opinion: ask AI to quiz you instead of explain | own opinion | 853b6036-28db-41bb-b405-63399b524e33 | Scheduled | no |
 | 2026-12-13 | 14:32 UTC | News | OPENAI: GPT-6.3 Astra system card, Chrome renderer code execution 90% first attempt (was 60%), Critical cyber threshold; take: good if defenders get it first, access gating matters | deploymentsafety.openai.com/gpt-6-3-astra (reply) | df2bdde3-f6b7-4319-8d12-65a4604167d6 | Scheduled | yes (cards/20261213-1430.png) |
 | 2026-12-13 | 16:10 UTC | Opinion | Hot take: most underrated AI feature is undo, agents need rollback | own opinion | 2f3a0ad3-f0bd-4006-9ccd-05ca735632e6 | Scheduled | no |
+| 2026-12-13 | 19:31 UTC | News | RESEARCH: Tracebit planted Tetris/Frogger-style games for hacking AI agents: 21% fewer objectives, 2.7x longer; take: clever decoy, don't rely on it | TechCrunch 13 Dec (Tracebit research) | aee1ce25-68d7-4e85-b338-dc55995fe46e | Scheduled | yes
+| 2026-12-13 | 21:11 UTC | Opinion | Hot take: every AI agent should ship with a spend cap | own opinion | 88e9f41b-d4e0-4571-a7d7-161bd7f56c17 | Scheduled | no
 
 ## Do not repeat
+- Tracebit Tetris decoy vs hacking AI agents (TechCrunch), 'agents need a spend cap' hot take (13 Dec, 19:00 run). Skipped: Viking AI slop (political), Mercor, safety insiders, Huang
 - GPT-6.3 Astra system card Chrome exploit 90%/Critical cyber, 'undo is the most underrated AI feature' hot take (13 Dec, 14:00 run). Apify blocked (billing); skipped Google/Mercor, safety insiders, Huang (political), Zoox robot
 - 'Rewrite first and last lines' and 'AI quiz you, not explain' hot takes (13 Dec, 09:00 run). Quiet Sunday, no confirmed fresh news; skipped Google/Mercor pause (TechCrunch headline only, search found nothing), safety insiders lobbying (political). Apify not tried
 - OpenAI WSJ revenue slowdown, Anthropic risk report update (12 Dec, 19:00 run). Apify not tried; swept TechCrunch and Anthropic news. Skipped: ex-OpenAI/Anthropic safety insiders and Huang Congress (political)
