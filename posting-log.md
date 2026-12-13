@@ -172,8 +172,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-12 | 21:12 UTC | News | ANTHROPIC: risk report update, misalignment low (was very low), AI R&D risk uncertain (was low), pretraining delayed to January; take: worse rating takes honesty | anthropic.com/news/risk-report-updates (reply) | 46a3494a-37a0-426b-8a30-29a0f050b407 | Scheduled | yes (cards/20261212-2110.png) |
 | 2026-12-13 | 09:32 UTC | Opinion | Hot take: rewrite only the first and last lines of AI writing to sound human | own opinion | 8a96cf15-08c8-4b10-838e-7ba93699ac63 | Scheduled | no |
 | 2026-12-13 | 11:12 UTC | Opinion | Unpopular opinion: ask AI to quiz you instead of explain | own opinion | 853b6036-28db-41bb-b405-63399b524e33 | Scheduled | no |
+| 2026-12-13 | 14:32 UTC | News | OPENAI: GPT-6.3 Astra system card, Chrome renderer code execution 90% first attempt (was 60%), Critical cyber threshold; take: good if defenders get it first, access gating matters | deploymentsafety.openai.com/gpt-6-3-astra (reply) | df2bdde3-f6b7-4319-8d12-65a4604167d6 | Scheduled | yes (cards/20261213-1430.png) |
+| 2026-12-13 | 16:10 UTC | Opinion | Hot take: most underrated AI feature is undo, agents need rollback | own opinion | 2f3a0ad3-f0bd-4006-9ccd-05ca735632e6 | Scheduled | no |
 
 ## Do not repeat
+- GPT-6.3 Astra system card Chrome exploit 90%/Critical cyber, 'undo is the most underrated AI feature' hot take (13 Dec, 14:00 run). Apify blocked (billing); skipped Google/Mercor, safety insiders, Huang (political), Zoox robot
 - 'Rewrite first and last lines' and 'AI quiz you, not explain' hot takes (13 Dec, 09:00 run). Quiet Sunday, no confirmed fresh news; skipped Google/Mercor pause (TechCrunch headline only, search found nothing), safety insiders lobbying (political). Apify not tried
 - OpenAI WSJ revenue slowdown, Anthropic risk report update (12 Dec, 19:00 run). Apify not tried; swept TechCrunch and Anthropic news. Skipped: ex-OpenAI/Anthropic safety insiders and Huang Congress (political)
 - OpenAI x Mazda Astra crash can, OpenAI Astra cryo-EM protein structures (12 Dec, 14:00 run). Quiet sweep: Apify not tried; skipped Huang/nationalizing AI (political), Google engineer resignation, Instinct app (posted 8 Dec)
