@@ -72,16 +72,20 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-13)
-Still no engagement data for our own account (scraper returns 0 tweets for @AIMasteryGuy; Blotato analytics null). Lessons below are from the 30 Nov teardown plus one variety observation.
+## Daily lessons (auto-updated 2026-12-14)
+Our own account: 12 posts, 0 views, 0 likes, 1 follower (tweet-ID check, 14 Dec); `from:AIMasteryGuy` search returns nothing. Likely suppressed, so post lessons below are provisional. Reply lessons come from the 14 Dec scan of 103 replies under Polymarket, sama and AndrewCurran_.
 
 ### Posts: do more / do less
 - Do more: short posts under 280 characters with a take in the last line (30 Nov teardown, 1,102 posts).
-- Do more: vary openers (question, number, how-to, news with a take); 13 Dec had 3 of 6 posts opening "Hot take:".
+- Do more: vary openers (question, number, how-to, news with a take) (13 Dec had 3 of 6 opening "Hot take:").
 - Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day (13 Dec posting log).
-- Do less: two posts on the same theme (e.g. agent safety) within a day; 13 Dec had undo and spend cap 5 hours apart.
-- Do less: padding. Post fewer rather than near-duplicates (X treats them as spam).
+- Do less: two posts on the same theme within a day (undo and spend cap, 13 Dec).
+- Do less: padding. Fewer posts beat near-duplicates while the account has 0 views (14 Dec check: 12 posts, 0 views).
 
 ### Replies: do more / do less
-- Do more: one sharp line within 10 to 20 minutes of a big account's post (30 Nov teardown).
-- Do less: links in replies, long replies.
+- Do more: one punchy line of 3 to 15 words; the plain-text top replies were 3 to 22 words, the 150-word reply got 2 likes (top-reply scan, 14 Dec).
+- Do more: reply within 1 to 20 minutes of the original; all top 10 replies did (14 Dec scan).
+- Do more: a dry or personal joke, or a "now let's see X" next-step twist; the top reply (259 likes) did that in 12 words (14 Dec scan).
+- Do more: use big posts that already have many replies; 7 of the top 10 repliers had under 1,300 followers (14 Dec scan).
+- Do less: balanced, explaining, agreeing replies ("The degree isn't the interesting part..."); none of the top 10 were that style (14 Dec scan).
+- Do less: links in replies, replies over 25 words.
