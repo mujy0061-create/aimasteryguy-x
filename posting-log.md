@@ -178,8 +178,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-13 | 21:11 UTC | Opinion | Hot take: every AI agent should ship with a spend cap | own opinion | 88e9f41b-d4e0-4571-a7d7-161bd7f56c17 | Scheduled | no
 | 2026-12-14 | 09:32 UTC | News | ANTHROPIC: Claude Science moving from standalone app into Claude, beta on Pro/Max/Ultra/Team/Enterprise, runs on own computer/server/Slurm; take: own-hardware data is the selling point | claude.com/product/claude-science | fd0fe792-7fb4-482a-8084-abe0b54141a7 | Scheduled | yes |
 | 2026-12-14 | 11:12 UTC | Opinion | Honestly, custom instructions are the most useful AI setting nobody touches | own opinion | 6ff5f56d-5cc5-4049-8331-f91488d202df | Scheduled | no |
+| 2026-12-14 | 14:31 UTC | Quote | DEEPSEEK: V4.1-Flash-1214 live on web/app/API, parallel tool calls, admits gap to proprietary; take: honesty rare, test on dull chores | x.com/deepseek_ai/status/2132452693746864478 | 6866e9dd-2463-4ffe-a195-752032f405df | Scheduled | no (quote) |
+| 2026-12-14 | 16:11 UTC | News | ANTHROPIC: survey of 490,074 Claude users, top request safer AI (32%); take: opt-in sample, a mood not a poll | techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/ (reply) | d75020ba-e956-4f26-8273-8a3861a0a9a3 | Scheduled | yes (cards/20261214-1610.png) |
 
 ## Do not repeat
+- DeepSeek V4.1-Flash-1214, Anthropic 490k-user Claude survey (14 Dec, 14:00 run). Apify returned only DeepSeek; skipped Viking AI slop (political), Mercor, safety insiders, Huang
 - Claude Science moving into Claude, 'custom instructions' opinion (14 Dec, 09:00 run). Quiet Monday; Apify returned only testingcatalog/kimmonismus. Skipped: Dario Amodei Bloomberg 'no models too dangerous' and AI-speeds-R&D percentages (could not confirm at source), Grok 4.8 (unreleased), Astra Sleeping badge (leak), AGI claim (commentator)
 - Tracebit Tetris decoy vs hacking AI agents (TechCrunch), 'agents need a spend cap' hot take (13 Dec, 19:00 run). Skipped: Viking AI slop (political), Mercor, safety insiders, Huang
 - GPT-6.3 Astra system card Chrome exploit 90%/Critical cyber, 'undo is the most underrated AI feature' hot take (13 Dec, 14:00 run). Apify blocked (billing); skipped Google/Mercor, safety insiders, Huang (political), Zoox robot
