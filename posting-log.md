@@ -331,3 +331,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Published today (5 so far): 09:32, 11:12, 14:32, 16:10, 19:31 UTC. Scheduled (1): agent spend-cap hot take 21:11. Failed: none.
 - Numbers: Blotato analytics null. Scraper blocked by "Too many outstanding invoices" (Apify billing), so no views, likes, followers or comments recorded.
 - Real comments on our posts: unknown (scraper blocked).
+
+## Status check 2026-12-14, 20:15 UTC
+- Published today (5 so far): 09:32, 11:12, 14:31, 16:11, 19:32 UTC. Scheduled (1): Claude Home Screen widgets 21:12. Failed: none.
+- Numbers: Blotato analytics null. Scraper runs fine but returns 0 tweets for from:AIMasteryGuy, so no views, likes or followers recorded.
+- Real comments on our posts: none found (to:AIMasteryGuy returned 0).
+- Reply lists: 20:20 list written (10 posts, mostly the OpenAI Skydive launch).
