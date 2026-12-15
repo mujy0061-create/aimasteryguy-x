@@ -347,3 +347,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null. Scraper runs fine but returns 0 tweets for from:AIMasteryGuy, so no views, likes or followers recorded.
 - Real comments on our posts: none found (to:AIMasteryGuy returned 0).
 - Reply lists: 20:20 list written (10 posts, mostly the OpenAI Skydive launch).
+
+## Status check 2026-12-15, 20:15 UTC
+- Published today (5 so far): 09:31, 11:11, 14:31, 16:11, 19:31 UTC. Scheduled (1): "ask AI to argue against you" tip 21:11. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned 0 tweets for from:AIMasteryGuy, so no views, likes or follower count recorded.
+- Real comments on our posts: none found (to:AIMasteryGuy returned 0).
+- Reply lists: 20:15 list written (10 posts: SemiAnalysis Jalapeño chip, Polymarket 100-agent teams, AlexFinn games, Anthropic agent-teams report, Claude Science).
