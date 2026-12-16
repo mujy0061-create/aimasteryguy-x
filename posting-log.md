@@ -363,3 +363,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned 0 tweets for from:AIMasteryGuy, so no views, likes or follower count recorded.
 - Real comments on our posts: none found (to:AIMasteryGuy returned 0).
 - Reply lists: 20:15 list written (10 posts: SemiAnalysis Jalapeño chip, Polymarket 100-agent teams, AlexFinn games, Anthropic agent-teams report, Claude Science).
+
+## Status check 2026-12-16, 20:15 UTC
+- Published today (5 so far): 09:31, 11:11, 14:31, 16:11, 19:31 UTC. Scheduled (1): Cognition/Zellic security post 21:11. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned 0 tweets for from:AIMasteryGuy, so no views, likes or follower count recorded.
+- Real comments on our posts: none found (to:AIMasteryGuy returned 0).
+- Reply lists: 20:10 list written (10 posts: Gemini Live Duplex, Logan Kilpatrick, Primeagen, Lydia Hallie bans, Anthropic Rust SDK, ARC-AGI-3, Codex approvals).
