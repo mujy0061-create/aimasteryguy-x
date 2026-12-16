@@ -72,21 +72,21 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-15)
-Our own account: 6 posts on 15 Dec, 1 view in total, 0 likes, 1 follower (tweet-ID check, 22:35 UTC); `from:AIMasteryGuy` search still returns nothing. Likely suppressed, so post lessons are provisional. Reply lessons come from the 15 Dec scan of 195 replies under Grok Bot, FearedBuck, claudeai, ClaudeDevs and Logan Kilpatrick posts.
+## Daily lessons (auto-updated 2026-12-16)
+Our own account: 12 posts on 15 and 16 Dec, 1 view in total, 0 likes, 1 follower (tweet-ID check, 22:35 UTC); `from:AIMasteryGuy` search returns nothing, so post and reply lessons for our own account are still unmeasured and the account looks suppressed. Reply lessons come from the 16 Dec scan of 200 replies under claudeai and Jeff Dean posts, plus the 15 Dec scan of 195 replies.
 
 ### Posts: do more / do less
 - Do more: short posts under 280 characters with a take in the last line (30 Nov teardown, 1,102 posts).
 - Do more: vary openers (question, number, how-to, news with a take) (13 Dec had 3 of 6 opening "Hot take:").
-- Do more: short, funny or relatable lines in the style of the top replies (3 to 9 words got the likes, 15 Dec scan); try one per day.
+- Do more: one post a day that voices what the crowd already wants or jokes about a shared AI habit (3 to 9 words got the likes in both reply scans, 15 and 16 Dec).
 - Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day (13 Dec posting log).
 - Do less: two posts on the same theme within a day (undo and spend cap, 13 Dec).
-- Do less: padding; news posts that restate the headline before the take. 6 posts got 1 view (15 Dec check), so fewer, sharper posts beat volume.
+- Do less: padding; news posts that restate the headline before the take. 12 posts over 15 and 16 Dec got 1 view, so fewer, sharper posts beat volume.
 
 ### Replies: do more / do less
-- Do more: 3 to 9 words; 7 of the top 10 outside replies were that short, the 27-word one got 22 likes (top-reply scan, 15 Dec).
-- Do more: a joke built from the post's own nouns, said in character (596 likes: "Jarvis can you fix back my shredded heart", 15 Dec scan).
-- Do more: be among the first replies, ideally 1 to 5 minutes after the post; 8 of the top 10 landed within 12 minutes (15 Dec scan).
-- Do more: pick posts with thousands of likes and a fresh age; the 7.3k-like shredder post produced the top 3 replies (15 Dec scan).
-- Do less: balanced, explaining or "the real story is" replies; none of the top 10 were that style, and our 22:10 drafts were all 17 to 25 words (15 Dec).
-- Do less: links in replies, replies over 15 words.
+- Do more: 12 words or fewer; the top 10 outside replies had a median of 6.5 words and none was over 17 (top-reply scan, 16 Dec).
+- Do more: say what the audience is already asking for, or a quip at a rival or yourself ("Just release opus 5.6" 228 likes, 16 Dec; "Jarvis can you fix back my shredded heart" 596 likes, 15 Dec).
+- Do more: be among the first replies, ideally 1 to 11 minutes after the post; 5 of the top 10 landed in that window (16 Dec); a good line can still win later (65 and 104 likes at 109 and 187 minutes).
+- Do more: pick posts with thousands of likes and a fresh age (claudeai Office post 3.4k likes produced 5 of the top 10, 16 Dec).
+- Do less: balanced, explaining or "the real story is" replies; none of the top 20 across two scans were that style, and our 22:10 drafts on 16 Dec were all 21 to 27 words.
+- Do less: links in replies, replies over 15 words, and agreeing in a long sentence.

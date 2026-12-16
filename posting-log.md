@@ -312,6 +312,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Weekly review (Sunday) was skipped on 6 Dec for lack of real numbers; still none.
 
 ## Review history
+- 2026-12-16: followers 1, posts 6 (0 views, 0 likes each; 1 view across 15 and 16 Dec), replies sent unknown (search returns 0), best item none. Main change: reply drafts capped at 12 words with quips or the crowd's own wish; Mujy to check account suppression.
 - 2026-12-15: followers 1, posts 6 (1 view in total, 0 likes), replies sent unknown (search returns 0), best item none (14:31 tool list had the only view). Main change: reply drafts capped at 10 words, a joke from the post's own subject, first 1 to 5 minutes; Mujy to check account suppression.
 - 2026-12-14: followers 1, posts 6 (0 views, 0 likes each, 12 over two days), replies sent unknown (search returns 0), best item none. Likely suppressed account; tweet-ID lookup now works. Main change: Mujy checks account status urgently; reply drafts become 3 to 15 word punchlines within 20 minutes.
 - 2026-12-13: followers unknown, posts 6 (views unknown), replies sent unknown, best item none. Scraper billing fixed but returns 0 tweets for our account (search visibility?). Main change: check account visibility by hand; cap "Hot take" openers at 2 a day.
