@@ -72,22 +72,23 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-18)
-Our own account: 6 posts on 18 Dec, 0 views, 0 likes, 2 followers (tweet-ID check, 22:34 UTC; was 1); about 1 view across 30 posts since 14 Dec, and `from:AIMasteryGuy` search returns nothing, so our own reply results are unmeasured and the account looks suppressed. Reply lessons come from the 18 Dec scan (63 rows, posts only 25 to 60 minutes old, so small counts) plus the 15 to 17 Dec scans.
+## Daily lessons (auto-updated 2026-12-19)
+Our own account: 6 posts on 19 Dec, none readable by search, 2 followers (same as 18 Dec), source self-replies at 0 likes; replies Mujy sent are unmeasured. Reply lessons come from the 19 Dec scan (100 rows, sama, Polymarket and thsottiaux threads) plus earlier scans.
 
 ### Posts: do more / do less
 - Do more: short posts under 280 characters with a take in the last line (30 Nov teardown, 1,102 posts).
-- Do more: one post a day that voices what the crowd already feels (usage limits, off switches, a naming joke); top replies 15 to 18 Dec were shared feelings.
-- Do more: vary openers (question, number, how-to, worry); all 6 posts on 18 Dec used "NAME: fact. My take:".
+- Do more: voice what the crowd already feels (usage limits, merged allowances, off switches); the top replies on 18 and 19 Dec were all shared grievances.
+- Do more: vary openers (question, number, how-to, worry); all 6 posts on 19 Dec again used "NAME: fact. My take:".
 - Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day (13 Dec posting log).
-- Do less: two posts on the same theme within a day (undo and spend cap, 13 Dec).
-- Do less: padding; headline restated before the take. 30 posts over 14 to 18 Dec got about 1 view, so fewer, sharper posts beat volume.
+- Do less: two posts on the same theme within a day (13 Dec).
+- Do less: padding; 41 posts since 14 Dec got about 1 view, so fewer, sharper posts beat volume.
 
 ### Replies: do more / do less
-- Do more: 12 words or fewer; median top reply was 11 words on 17 Dec, "What about Linux?" got 17 likes on 18 Dec.
-- Do more: be early; the top 3 replies on 18 Dec landed 5.5 to 10 minutes after the original, 6 of the top 10 within 10 minutes on 17 Dec. Pick posts under 12 minutes old.
-- Do more: voice the crowd's worry or ask the obvious missing question ("Linux?", usage limits fear, 25 and 17 likes, 18 Dec); fan reactions and naming jokes also won (17 Dec).
-- Do more: pick posts with thousands of likes; small repliers still won (a 26-follower account got 25 likes, 18 Dec).
-- Do less: balanced, explaining or "the real test is" replies; none of the top 30 across three scans was that style.
+- Do more: 12 words or fewer, enforced; plain winners on 19 Dec had 4 to 9 words ("We are so back!" 892 likes, GTA 6 joke 214 likes). Today's drafts averaged about 16.
+- Do more: be early; 8 of the top 10 replies on 19 Dec landed within 5 minutes of the original. Pick posts under 10 minutes old.
+- Do more: voice the crowd's grievance or ask the missing question ("unmerge chat and work" 96 likes, "EU?" 11, "Linux?" 17 on 18 Dec).
+- Do more: one-line joke built from the post's own subject (GTA 6 under the AI-hackers-play-games post, 214 likes; ADHD bots, 75).
+- Do more: a useful fact for the crowd (time-zone conversion, 970 and 1,442 likes) when the post is a timed event.
+- Do less: balanced, explaining or "quiet big one" analysis; none of the top 40 across four scans was that style.
 - Do less: invented personal details ("my 47 open tabs", 18 Dec draft); breaks the no-invented-experiences rule.
-- Do less: links in replies, replies over 15 words, long agreement, and jokes with no shared feeling (Windows-update jokes got 0 likes three times, 18 Dec).
+- Do less: links, replies over 15 words, bare praise ("super!" 1 like from a 30k account) and jokes with no shared feeling (Windows-update jokes 0 likes three times, 18 Dec).
