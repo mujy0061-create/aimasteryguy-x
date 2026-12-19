@@ -410,3 +410,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned 0 tweets for from:AIMasteryGuy, so no views, likes or follower count recorded.
 - Real comments on our posts: none found (to:AIMasteryGuy returned 0).
 - Reply lists: 20:10 list written (10 posts: Neel Nanda resignation, GPT-6.3 Astra challenge, Gemini Helium reactions, Hermes Mobile, Grok Build).
+
+## Status check 2026-12-19, 20:15 UTC
+- Published today (5 so far): 09:30, 11:10, 14:32, 16:12, 19:31 UTC. Scheduled (1): Lovable native apps post 21:11. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned no results for from:AIMasteryGuy and to:AIMasteryGuy, so no views, likes, followers or real replies recorded.
+- Note: kaitoeasyapi scraper is discontinued (410 Gone); used apidojo/tweet-scraper. Handle search returned only 18 Dec posts.
+- Reply lists: 20:15 list written (9 posts, mostly the Anthropic Opus research block backlash).
