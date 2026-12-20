@@ -426,3 +426,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned no results for from:AIMasteryGuy and to:AIMasteryGuy, so no views, likes, followers or real replies recorded.
 - Note: kaitoeasyapi scraper is discontinued (410 Gone); used apidojo/tweet-scraper. Handle search returned only 18 Dec posts.
 - Reply lists: 20:15 list written (9 posts, mostly the Anthropic Opus research block backlash).
+
+## Status check 2026-12-20, 20:15 UTC
+- Published today (5 so far): 09:31, 11:11, 14:31, 16:11, 19:31 UTC. Scheduled (1): OpenAI "judgement bubble" post 21:11. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned no results for from:AIMasteryGuy and to:AIMasteryGuy, so no views, likes, followers or real replies recorded.
+- Weekly review (Sunday): not enough returned numbers to rank formats, reply targets or follower growth; analytics and scraper both empty all week.
+- Reply lists: 20:15 list written (9 posts: kimmonismus x2, Grok bot 1.14, Demis, Cuban, Teknium, Uber playbook, Jensen/Claude limits, Etched chips).
