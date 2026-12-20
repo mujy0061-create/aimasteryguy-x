@@ -72,23 +72,23 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-19)
-Our own account: 6 posts on 19 Dec, none readable by search, 2 followers (same as 18 Dec), source self-replies at 0 likes; replies Mujy sent are unmeasured. Reply lessons come from the 19 Dec scan (100 rows, sama, Polymarket and thsottiaux threads) plus earlier scans.
+## Daily lessons (auto-updated 2026-12-20)
+Our own account: still unreadable on 20 Dec (no posts or replies returned by search, followers last seen 2), no reply boxes ticked. Reply lessons come from the 20 Dec scan (100 rows, 5 threads) plus earlier scans.
 
 ### Posts: do more / do less
 - Do more: short posts under 280 characters with a take in the last line (30 Nov teardown, 1,102 posts).
-- Do more: voice what the crowd already feels (usage limits, merged allowances, off switches); the top replies on 18 and 19 Dec were all shared grievances.
-- Do more: vary openers (question, number, how-to, worry); all 6 posts on 19 Dec again used "NAME: fact. My take:".
+- Do more: voice what the crowd already feels (fatigue, usage limits, refusals); the top replies on 18 to 20 Dec were all shared feelings.
+- Do more: vary openers (question, number, how-to, worry); all posts on 19 Dec used "NAME: fact. My take:".
 - Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day (13 Dec posting log).
 - Do less: two posts on the same theme within a day (13 Dec).
-- Do less: padding; 41 posts since 14 Dec got about 1 view, so fewer, sharper posts beat volume.
+- Do less: padding; about 41 posts since 14 Dec got about 1 view, so fewer, sharper posts beat volume.
 
 ### Replies: do more / do less
-- Do more: 12 words or fewer, enforced; plain winners on 19 Dec had 4 to 9 words ("We are so back!" 892 likes, GTA 6 joke 214 likes). Today's drafts averaged about 16.
-- Do more: be early; 8 of the top 10 replies on 19 Dec landed within 5 minutes of the original. Pick posts under 10 minutes old.
-- Do more: voice the crowd's grievance or ask the missing question ("unmerge chat and work" 96 likes, "EU?" 11, "Linux?" 17 on 18 Dec).
-- Do more: one-line joke built from the post's own subject (GTA 6 under the AI-hackers-play-games post, 214 likes; ADHD bots, 75).
-- Do more: a useful fact for the crowd (time-zone conversion, 970 and 1,442 likes) when the post is a timed event.
-- Do less: balanced, explaining or "quiet big one" analysis; none of the top 40 across four scans was that style.
-- Do less: invented personal details ("my 47 open tabs", 18 Dec draft); breaks the no-invented-experiences rule.
-- Do less: links, replies over 15 words, bare praise ("super!" 1 like from a 30k account) and jokes with no shared feeling (Windows-update jokes 0 likes three times, 18 Dec).
+- Do more: 10 words or fewer; 20 Dec winners were 3 to 12 words ("AI breakthrough fatigue." 4 likes), the only long one (150 words, 10 likes) came 5 hours late. Today's drafts had a median of 13.
+- Do more: be early; the top replies on the kimmonismus post landed about 1 to 2 minutes in (95 and 29 likes). Pick posts under 10 minutes old; none of today's 69 drafts were.
+- Do more: say what everyone half-feels ("adapting so quickly it's ridiculous", 95 likes; "even worse in cybersecurity", 59 likes).
+- Do more: a short, real first-hand detail from the same field, with a photo when we truly have one (62-follower account, 26 likes under Elon). Never invent it.
+- Do more: a one-line joke built from the post's own subject (GTA 6 joke, 214 likes, 19 Dec).
+- Do less: balanced, explaining or policy-opinion replies ("Distribution and trust don't fall with it"); 0 likes for the 40 to 50 word versions on 20 Dec, none in the top 40 across five scans.
+- Do less: invented personal details (18 Dec draft); breaks the no-invented-experiences rule.
+- Do less: links, over 12 words, bare praise, "welcome to the future" statements and jokes with no shared feeling.
