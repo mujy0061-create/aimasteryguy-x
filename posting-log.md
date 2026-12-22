@@ -458,3 +458,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 1 (09:31 post), 2 (11:11 post), 1 (19:34 post); likes 0 on every post; each main post has 1 reply, which is our own source reply. No other views returned.
 - Real comments on our posts: none found (to:AIMasteryGuy returned only our own self-replies).
 - Reply lists: 20:10 list written (10 posts, all around the Claude Opus 5.6 / Sonnet 5.6 launch plus Luma Build).
+
+## Status check 2026-12-22, 20:15 UTC
+- Published today (8 main posts so far): 09:30, 10:50, 12:00, 14:01, 15:10, 16:45, 18:01, 19:41 UTC. Scheduled on X (1): OpenAI safety-case post 21:21. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 2 (09:30 post), 1 (10:50 post), 6 (12:00 post), 2 (18:01 post); likes 0 on every post; no views returned for the other posts. The 1 reply on each main post is our own source/prompt reply.
+- Real comments on our posts: none found (to:AIMasteryGuy returned only our own self-replies).
+- Reply lists: 20:15 list written (9 posts: OpenAI finance, Feige on AI, kimmonismus agent teams, Superalignment, METR, OpenAI safety case, INTELLECT-5-mini, Anthropic rogue-agent safeguards, Figure 400 robots).
