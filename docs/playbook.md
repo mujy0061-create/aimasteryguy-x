@@ -72,25 +72,25 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-21)
-Our account: 21 Dec, 6 posts, 13 views, 0 likes, followers 2, no reply of ours found. Reply evidence is from the 21 Dec scan of 5 big threads (200 rows) plus earlier scans.
+## Daily lessons (auto-updated 2026-12-22)
+Our account: 22 Dec, 9 posts, 13 views so far, 0 likes, followers 2, no reply of ours found (0 of 66 drafts ticked). Reply evidence is the 22 Dec scan of 5 big threads (200 rows) plus earlier scans. All our numbers are single digits, so treat post lessons as weak.
 
 ### Posts: do more / do less
-- Do more: short posts under 280 characters; 5 short posts averaged 2.2 views on 21 Dec, the one 1,050-character post got 2 (too small to call).
-- Do more: one long Premium post a day at most, so long vs short can be compared.
-- Do more: voice what the crowd already feels (fatigue, usage limits, refusals); top replies on 18 to 21 Dec were shared feelings.
-- Do more: vary openers (question, number, how-to, worry); all 12 posts on 20 and 21 Dec used "NAME: fact. My take:".
-- Do less: "NAME: fact. My take:" for every post; same shape, 0 likes in 12 posts.
+- Do more: short "how to ... in an AI video, one line does it" posts; 6 and 3 views on 22 Dec vs 1 to 2 for news posts (tiny numbers).
+- Do more: one long Premium post a day at most; the long 21 Dec constitution post reached 7 views, the best of that day, so long is not hurting.
+- Do more: vary openers (question, number, how-to, worry); news posts that all start "NAME: fact. My take:" got 0 likes in 18 posts.
+- Do more: voice what the crowd already feels (fatigue, limits, refusals); top replies on 18 to 22 Dec were shared feelings.
+- Do less: more than 4 news posts a day; the 3 news posts on 22 Dec averaged 1.3 views.
 - Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day (13 Dec posting log).
-- Do less: two posts on the same theme within a day (13 Dec); OpenAI stories were 4 of 6 posts on 21 Dec.
+- Do less: two posts on the same theme within a day (OpenAI was 4 of 6 posts on 21 Dec).
 - Do less: padding; the account averages about 2 views a post, so fewer, sharper posts beat volume.
 
 ### Replies: do more / do less
-- Do more: 8 to 20 words; the 21 Dec winners were 8 to 16 words (157, 51, 46 likes); the 28-word one came 5 hours late (11 likes).
-- Do more: be early; outside winners landed 3 to 19 minutes after the post. Pick posts under 10 minutes old; none of the 21 Dec lists did (51 to 150 minutes).
-- Do more: a cheeky guess at the reason ("Because they needed Anthropic to have a successful IPO", 157 likes, 41 followers).
-- Do more: a one-line joke built from the post's own subject (kadhai paneer joke, 18 likes; GTA 6 joke, 214 likes, 19 Dec).
-- Do more: say what everyone half-feels ("adapting so quickly it's ridiculous", 95 likes, 20 Dec).
-- Do less: balanced, explaining or policy-opinion replies; 0 likes for 40 to 50 word versions on 20 Dec.
+- Do more: 6 to 18 words; median 14 words in the top 10 text replies on 22 Dec, and 8 of 10 were 26 words or fewer.
+- Do more: be early; 5 of the top 10 landed within 5 minutes, 8 of 10 within 24. List only posts 10 minutes old or less (only 3 of 66 drafts on 22 Dec met that).
+- Do more: a cheeky guess at the motive ("insiders went long before anthropic published this?", 272 likes, 3 min).
+- Do more: a one-line joke from the post's own subject ("psychic: i see a very large AI bill in your future", 104 likes, from a 23-follower account).
+- Do more: say what everyone half-feels ("Delete this. AI may use this tweet for training data", 137 likes, 2 min).
+- Do less: explaining or "the useful test is..." replies of 20 to 30 words; none of the top 10 were explainers.
 - Do less: invented personal details (18 Dec draft); breaks the no-invented-experiences rule.
-- Do less: links, bare praise, "welcome to the future" lines, and lists of posts over 30 minutes old.
+- Do less: links, bare praise, "welcome to the future" lines, and lists of posts over 30 minutes old (median 66 minutes on 22 Dec).
