@@ -474,3 +474,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 2 (09:30 post), 1 (10:50 post), 6 (12:00 post), 2 (18:01 post); likes 0 on every post; no views returned for the other posts. The 1 reply on each main post is our own source/prompt reply.
 - Real comments on our posts: none found (to:AIMasteryGuy returned only our own self-replies).
 - Reply lists: 20:15 list written (9 posts: OpenAI finance, Feige on AI, kimmonismus agent teams, Superalignment, METR, OpenAI safety case, INTELLECT-5-mini, Anthropic rogue-agent safeguards, Figure 400 robots).
+
+## Status check 2026-12-23, 20:10 UTC
+- Published today (8 main posts so far): 09:31, 10:50, 12:00, 14:01, 14:31, 16:11, 18:01, 19:31 UTC. Scheduled on X (3): Cloudflare 3,000% attack-calls post 21:11 today, "how to write an ai video prompt in 4 parts" 14:00 and "how to stop faces melting" 18:00 on 24 Dec. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 2 (09:31 post), 6 (12:00 post), 26 (18:01 how-to video post); likes 0 on every post; no views returned for the other posts. The 1 reply on each main post is our own source/prompt reply.
+- Real comments on our posts: none found (to:AIMasteryGuy returned no rows).
+- Reply lists: 20:10 list written (10 posts: claudeai widgets, ClaudeDevs Projects messaging, bcherny, OpenAIDevs Agents API, bchesky, GoogleDeepMind Antigravity, nikitabier, kimmonismus, Dexerto, gdb).
