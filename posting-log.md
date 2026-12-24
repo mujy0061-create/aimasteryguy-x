@@ -240,8 +240,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-24 | 11:12 | Opinion | Hot take: use Claude's 2x limits before 3 Jan on one big job | anthropic.com/news Opus/Sonnet 5.6 (reply) | bc0c0678-cbce-4b6d-bbba-8fabdf6b7a1a | Scheduled | no | about 330 |
 | 2026-12-24 | 15:10 | Resource list (long) | TOOL LIST: 3 tools that run AI on your own computer: Ollama, Jan, GPT4All; verdict start with Jan | ollama.com, jan.ai, nomic.ai/gpt4all (reply) | ef58ba2e-be18-4884-84a1-fa46172fd790 | Scheduled | yes | 1083 |
 | 2026-12-24 | 16:45 | Opinion | Unpopular opinion: list your three AI jobs before paying for another subscription | none (opinion) | 7bf0d50c-41a1-4d05-94f4-a477c8cf34c0 | Scheduled | no | 258 |
+| 2026-12-24 | 19:32 | News | OPENAI: ChatGPT and Codex upgraded stereo sound generation (effects, ambience, music, speech); take: silent AI demos look unfinished | x.com/OpenAIDevs/status/2135893530501685493 (reply) | 6cab6149-0679-43df-b45a-f4f0eb7af407 | Scheduled | yes | 399 |
+| 2026-12-24 | 21:12 | News | GOOGLE: DeepMind Gemini Helium choreographs dance for four robots via Antigravity HRI plugin; take: easy case, want messy real jobs | x.com/GoogleDeepMind/status/2136144985380864079 (reply) | f329e549-f360-4411-bc9b-921ef1755699 | Scheduled | yes | 340 |
 
 ## Do not repeat
+- OpenAI ChatGPT/Codex sound generation, Google DeepMind Gemini Helium robot dance (24 Dec, 19:00 run). Skipped: Clay Institute AI maths (CMI primary not retrieved), Anthropic $2.1t valuation (aggregator only), Teknium allegation (unconfirmed)
 - Resource list 24 Dec: Ollama, Jan, GPT4All (do not list again before 7 Jan); 'list your three AI jobs before another subscription' opinion (24 Dec, 14:00 run). Slots 15:10/16:45 to clear other tasks' 14:01 and 18:00 posts. Skipped: Anthropic 'agents run the show' TechCrunch (same story as METR post), ChatGPT for Financial Services (Sept launch, not new)
 - OpenAI Animating worlds / GPT-Ada 3D scenes, Claude 2x usage limits until 3 Jan opinion (24 Dec, 09:00 run). Skipped: Altman federal agency (political), Palo Alto/Terra, Anthropic speed-limit pilot (page 404)
 - METR/Anthropic agent escape report (TechCrunch), Cloudflare 3,000% attack-call jump (23 Dec, 19:00 run). Skipped: OpenAI cyber loosening (opinion covers), Muse calendar, Google deleted blog post
