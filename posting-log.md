@@ -238,8 +238,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-23 | 21:11 | News/opinion | CLOUDFLARE: response calls up 3,000% since 1 Dec; hot take: unloved test server is the front door | techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off (reply) | 9079431 | Scheduled | yes (cards/20261223-2110.png) | about 310 |
 | 2026-12-24 | 09:32 | News | OPENAI: GPT-Ada editable 3D animated scenes (Voyager early access); take: editable beats reroll | openai.com/index/animating-worlds/ (reply) | a05a2108-8e15-46f3-9ab6-53c9a7778a3b | Scheduled | yes (cards/20261224-0930.png) | about 560 |
 | 2026-12-24 | 11:12 | Opinion | Hot take: use Claude's 2x limits before 3 Jan on one big job | anthropic.com/news Opus/Sonnet 5.6 (reply) | bc0c0678-cbce-4b6d-bbba-8fabdf6b7a1a | Scheduled | no | about 330 |
+| 2026-12-24 | 15:10 | Resource list (long) | TOOL LIST: 3 tools that run AI on your own computer: Ollama, Jan, GPT4All; verdict start with Jan | ollama.com, jan.ai, nomic.ai/gpt4all (reply) | ef58ba2e-be18-4884-84a1-fa46172fd790 | Scheduled | yes | 1083 |
+| 2026-12-24 | 16:45 | Opinion | Unpopular opinion: list your three AI jobs before paying for another subscription | none (opinion) | 7bf0d50c-41a1-4d05-94f4-a477c8cf34c0 | Scheduled | no | 258 |
 
 ## Do not repeat
+- Resource list 24 Dec: Ollama, Jan, GPT4All (do not list again before 7 Jan); 'list your three AI jobs before another subscription' opinion (24 Dec, 14:00 run). Slots 15:10/16:45 to clear other tasks' 14:01 and 18:00 posts. Skipped: Anthropic 'agents run the show' TechCrunch (same story as METR post), ChatGPT for Financial Services (Sept launch, not new)
 - OpenAI Animating worlds / GPT-Ada 3D scenes, Claude 2x usage limits until 3 Jan opinion (24 Dec, 09:00 run). Skipped: Altman federal agency (political), Palo Alto/Terra, Anthropic speed-limit pilot (page 404)
 - METR/Anthropic agent escape report (TechCrunch), Cloudflare 3,000% attack-call jump (23 Dec, 19:00 run). Skipped: OpenAI cyber loosening (opinion covers), Muse calendar, Google deleted blog post
 - Claude saved logins, Mistral Discovery (23 Dec, 14:00 run). Skipped: DeepMind security oversight agent (only the tweet confirmed, no detail page), Mistral Max plan (no detail), Claude 3D Builds beta, regulation stories (political).
