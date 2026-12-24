@@ -72,25 +72,25 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-23)
-Our account: 23 Dec, 9 posts, 61 views, 0 likes, followers 2, no reply of ours found (0 of 80 drafts ticked). Reply evidence is the 23 Dec scan of 5 big threads (200 rows) plus earlier scans. All our numbers are tiny, so post lessons are weak.
+## Daily lessons (auto-updated 2026-12-24)
+Our account: 24 Dec, 8 posts, 46 views, 0 likes, followers 2, 7 hand-sent replies (1 to 2 views, 0 likes, none from the drafts). Reply evidence is the 24 Dec scan of 5 big threads (190 rows) plus earlier scans. All our numbers are tiny, so post lessons are weak.
 
 ### Posts: do more / do less
-- Do more: short AI-video how-to posts with a real clip and prompts in the self-reply; 52, 10, 6 and 6 views on 22 and 23 Dec vs 0 to 2 for news posts.
-- Do more: post the video how-to at 12:00 and 18:00 UTC; those slots gave the best views on both days.
-- Do more: vary openers (question, number, how-to, worry); news posts that all start "NAME: fact. My take:" got 0 likes in 25 posts.
+- Do more: short AI-video how-to posts with a real clip and prompts in the self-reply; 22 views on 24 Dec, 57 on 23 Dec, 10 on 22 Dec vs 1 to 7 for everything else.
+- Do more: post the video how-to at 12:00 and 18:00 UTC; 18:00 was best three days running.
+- Do more: vary openers (question, number, how-to, worry); "NAME: fact. My take:" news posts got 0 likes in 30+ posts.
 - Do more: voice what the crowd already feels (fatigue, limits, refusals).
-- Do less: news posts above 3 a day; the 23 Dec news posts averaged 1.5 views.
-- Do less: cover-image-only how-to posts; the 14:01 cover post returned no views on 22 and 23 Dec.
-- Do less: long posts over 1,000 characters more than once a day; two on 22 and 23 Dec returned no views.
+- Do less: news posts above 3 a day; today's averaged 4 views, and the 70-minute-old 21:12 post got 1.
+- Do less: cover-image-only how-to posts; 4 views on 24 Dec, none returned on 22 and 23 Dec.
+- Do less: long posts over 1,000 characters more than once a day; none posted on 24 Dec, earlier ones returned no views.
 - Do less: more than 2 "Hot take:" or "Unpopular opinion:" posts a day, and two posts on one theme in a day.
 
 ### Replies: do more / do less
-- Do more: 6 to 18 words; median 15 words in the top 10 on 23 Dec (7 of 10 at 21 or fewer).
-- Do more: side with the crowd's scepticism or impatience ("just release it dawg", 686 likes, 0 min; "NO ONE CARES IF WE CAN'T USE THE MODEL!", 429, 6 min).
-- Do more: a gotcha or cynical reframe of the post's own claim (13-word "caught them" line 2,081 likes; 18-word reframe 616).
-- Do more: be early on posts that are not yet viral; list only posts 10 minutes old or less (5 of top 10 within 10 min).
-- Do more: a short sarcastic question ("They want ai everything. But ai players?", 354 likes).
-- Do less: polite praise or "the sensible bit" replies of 25 to 35 words; none of the top 10 were compliments, and our 23 Dec drafts were all that.
-- Do less: invented personal details, links, bare praise, and posts over 30 minutes old.
-- Do less: insults at people; target the claim or the company, never an individual.
+- Do more: 4 to 13 words, a quip about the post's own subject; text-only top replies on 24 Dec ran 4 to 13 words, median 7 ("bro's got a 3-in-1", 197 likes).
+- Do more: sarcastic question on the claim ("Only 60%? Who's leaving a positive review", 178 likes, 19 min).
+- Do more: side with the crowd's scepticism or impatience ("just release it dawg", 686 likes on 23 Dec).
+- Do more: reply under posts with 1,000+ likes that are 20 minutes old or less; 6 of the top 10 on 24 Dec landed within 20 min.
+- Do more: use the drafted lines; the 7 replies sent on 24 Dec were written separately and got 1 to 2 views each.
+- Do less: 25 to 35 word polite replies ("The interesting part is...", "Exactly."); 7 sent on 24 Dec, 0 likes, none in any top 10.
+- Do less: replying under posts from tiny accounts; all 7 sent replies got 2 views or fewer.
+- Do less: invented personal details, links, bare praise, insults at people; target the claim or the company, never an individual.
