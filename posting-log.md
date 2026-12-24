@@ -490,3 +490,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 2 (09:31 post), 6 (12:00 post), 26 (18:01 how-to video post); likes 0 on every post; no views returned for the other posts. The 1 reply on each main post is our own source/prompt reply.
 - Real comments on our posts: none found (to:AIMasteryGuy returned no rows).
 - Reply lists: 20:10 list written (10 posts: claudeai widgets, ClaudeDevs Projects messaging, bcherny, OpenAIDevs Agents API, bchesky, GoogleDeepMind Antigravity, nikitabier, kimmonismus, Dexerto, gdb).
+
+## Status check 2026-12-24, 20:10 UTC
+- Published today (7 main posts so far): 09:32, 11:12, 14:01, 15:10, 16:45, 18:01, 19:32 UTC. Scheduled on X (4): Gemini Helium robot dance post 21:12 today, and on 25 Dec: slow-motion 12:00, 6 shots 14:00, AI hands 18:00. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 7 (09:32 post), 4 (11:12), 4 (14:01), 4 (15:10), 4 (16:45), 10 (18:01 how-to video post); likes 0 on every post. The 1 reply on each main post is our own source/prompt reply.
+- Real comments on our posts: none found (to:AIMasteryGuy returned no rows). Note: the account has also posted hand-sent replies to others today (viewCount 1-2 each, 0 likes).
+- Reply lists: 20:15 list written (6 posts: AndrewCurran_, Pirat_Nation, kimmonismus x2, DeRonin_, sama).
