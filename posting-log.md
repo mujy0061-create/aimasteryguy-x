@@ -506,3 +506,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 7 (09:32 post), 4 (11:12), 4 (14:01), 4 (15:10), 4 (16:45), 10 (18:01 how-to video post); likes 0 on every post. The 1 reply on each main post is our own source/prompt reply.
 - Real comments on our posts: none found (to:AIMasteryGuy returned no rows). Note: the account has also posted hand-sent replies to others today (viewCount 1-2 each, 0 likes).
 - Reply lists: 20:15 list written (6 posts: AndrewCurran_, Pirat_Nation, kimmonismus x2, DeRonin_, sama).
+
+## Status check 2026-12-25, 20:15 UTC
+- Published today (8 main posts so far): 09:32, 10:50, 12:00, 14:01, 15:10, 16:45, 18:01, 19:30 UTC. Scheduled on X (3): "one chore" opinion post 21:10 today, sound-lines carousel 14:00 and same-character video how-to 18:00 on 26 Dec. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned: followers 2; views 7 (09:32 post), 1 (10:50), 24 (12:00 slow-motion video), 1 (14:01), 4 (15:10 roundup), 1 (16:45), 5 (18:01 hands video); no views returned for the 19:30 post; likes 0 on every post. The 1 reply on each main post is our own source/prompt reply.
+- Real comments on our posts: none found (to:AIMasteryGuy returned no rows from other people). Eight hand-sent replies at 18:02 to 18:21 returned 0 likes; only one returned a view count (1).
+- Reply lists: 20:10 list written (8 posts: testingcatalog Codex reset, gdb Astra, spectatorindex $30 AI attack, Sholto Douglas, AlexFinn, M1das_OW2, theo t3os, Kalshi Grok 4.8).
