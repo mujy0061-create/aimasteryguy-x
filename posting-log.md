@@ -524,3 +524,10 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Real comments on our posts: none found (to:AIMasteryGuy returned no rows from other people). Eight hand-sent replies at 18:02 to 18:21 returned 0 likes; only one returned a view count (1).
 - Reply lists: 20:10 list written (8 posts: testingcatalog Codex reset, gdb Astra, spectatorindex $30 AI attack, Sholto Douglas, AlexFinn, M1das_OW2, theo t3os, Kalshi Grok 4.8).
 - Reply lists: 08:15 list written (9 posts: jukan05, ShitpostRock, shivambhadani_, namingisweird, ai_for_success, spectatorindex, levelsio, beffjezos, Kalshi). Quiet morning; big-account search returned only ai_for_success and minchoi.
+
+## Status check 2026-12-26, 20:10 UTC
+- Published today (7 main posts so far): 09:32, 11:10, 14:01, 15:10, 16:45, 18:01, 19:31 UTC. Scheduled on X (4): "check price and free-tier limits" opinion post 21:11 today, and on 27 Dec: rain how-to 12:00, 6 colour looks carousel 14:00, clean ending how-to 18:00. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned: followers 8; likes 0 on every post; viewCount not returned for our own posts; each main post has 1 reply, which is our own source reply.
+- Real comments on our posts: 1 found (@vegetablemark, 01:06 UTC, on HAR files and session cookies); answer drafted in the 20:10 list.
+- Tooling: the kaitoeasyapi scraper actor is permanently discontinued (410 Gone). Used apidojo/tweet-scraper instead; routine prompt needs updating.
+- Reply lists: 20:10 list written (5 posts: theo x2, cremieuxrecueil, kimmonismus, ai_for_success). Quiet evening, big-lab accounts posted nothing new in the window.
