@@ -248,8 +248,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-25 | 16:45 | Opinion | Honestly, ask an AI 'what would change your mind?' after any answer | none (opinion) | 4ad25455-ba5d-495c-a411-82ff683b486c | Scheduled | no | ~230 |
 | 2026-12-25 | 19:30 | News | ANTHROPIC: 14-day speed limit pilot on Model 8, 0.3% vs 12% compute on capabilities work; take: measured number beats promise, outsiders should check | anthropic.com/news/piloting-a-speed-limit | f83f5b94-e7cf-44a2-bf1d-91e20ffdaddf | Scheduled | yes (cards/20261225-1930.png) | ~560 |
 | 2026-12-25 | 21:10 | Opinion | Honestly, use time off to automate one chore, not read launch threads | none (opinion) | 6045efc0-c577-44a9-85b5-a0e18f3fc085 | Scheduled | no | ~290 |
+| 2026-12-26 | 09:32 | News | TECHCRUNCH: at least 16 people left or pushed out of top AI labs since Feb; take: sixteen is a pattern | techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/ | 714d1e88-0597-4ed2-91a0-6cd973dd71e9 | Scheduled | yes (cards/20261226-0930.png) | ~480 |
+| 2026-12-26 | 11:10 | Opinion | Not convinced by the word 'agent' for anything asking permission every 30 seconds; 20-minute-job-while-I-make-tea test | none (opinion) | 64d72448-7fa0-456f-9531-676e9fafd49b | Scheduled | no | ~290 |
 
 ## Do not repeat
+- TechCrunch 'AI pace-quitting' 16 departures, 'agent needs permission every 30 seconds' opinion (26 Dec, 09:00 run). Quiet Saturday sweep (TechCrunch, Anthropic, OpenAI pages); nothing new from labs since 23 Dec. Slots 09:32/11:10 to clear other tasks' 14:00 post
 - Anthropic 14-day speed-limit pilot (Model 8), 'automate one chore over reading launch threads' opinion (25 Dec, 19:00 run). Quiet Christmas sweep (TechCrunch, Anthropic, OpenAI pages). Skipped: OpenAI 'A Sonnet for Another Machine' (page 404)
 - This week in AI ranking 25 Dec (Sonnet 5.6, GPT-Ada, safety cases, Cloudflare, agents poetry), 'what would change your mind?' opinion (25 Dec, 14:00 run). No fresh stories since 09:00 run; slots 15:10/16:45 to clear other tasks' 14:01 and 18:00 posts
 - Things MCP beta (Cultured Code), OpenAI agents poetry/wedding report (25 Dec, 09:00 run). Slots 09:32/10:50 to clear other tasks' 12:00 post. Skipped: Altman federal agency (political), Palo Alto/Terra, Anthropic speed-limit pilot, Anthropic Nasdaq 100 (snippet only)
