@@ -257,6 +257,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-27 | 09:32 | News + take | CRYPTO HACKS: WSJ via TechCrunch, North Korean hackers used Gemini/Claude/ChatGPT/Grok in nearly every stage, FaceStealer $400m+, 1,400+ victims; take: video call face is no proof, confirm by second route | techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/ (reply) | 91268a4e-e52a-475a-9744-9bd5fdca1cb1 | Scheduled | yes (cards/20261227-0930.png) | ~640 |
 | 2026-12-27 | 10:50 | Opinion | Not convinced by an AI answer just because it sounds sure; trust the one that says check this part | Science chatbot study (already posted 26 Dec) | 565783ff-a12a-4e06-8beb-18cfdf388ad7 | Scheduled | no | ~310 |
 | 2026-12-27 | 14:32 | Long how-to | The best use of AI this week isn't a new model: 10-minute AI year-end review, 6 steps (gather notes, strip private data, find patterns, ask what to drop, argue back, 3 goals for March) | Own opinion/how-to, no news source | 2ee27a43-8256-47af-9072-dd145ef73a73 | Scheduled | yes (cards/20261227-1430.png) | ~1,150 |
+| 2026-12-27 | 19:30 UTC | News | OPENAI: GPT-Ada helps physicists (M-theory accelerating-expansion model, Craig Standard Model lattice proof); take: better test than a benchmark, wait for outside reproduction | openai.com/index/gpt-ada-physics/ (reply) | cbd199cb-efac-416c-8e17-1e4cc8aec6c0 | Scheduled | yes (cards/20261227-1930.png) | ~690 |
+| 2026-12-27 | 21:10 UTC | Opinion | Overhyped: year-end best-AI-tools lists; underrated: keep the 2-3 tools you still opened in December | none | 8c5d258c-fc3f-4334-a01d-1f7247afc420 | Scheduled | no | ~250 |
 
 
 ## Do not repeat
@@ -537,3 +539,5 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Real comments on our posts: 1 found (@vegetablemark, 01:06 UTC, on HAR files and session cookies); answer drafted in the 20:10 list.
 - Tooling: the kaitoeasyapi scraper actor is permanently discontinued (410 Gone). Used apidojo/tweet-scraper instead; routine prompt needs updating.
 - Reply lists: 20:10 list written (5 posts: theo x2, cremieuxrecueil, kimmonismus, ai_for_success). Quiet evening, big-lab accounts posted nothing new in the window.
+
+- GPT-Ada physics preprints, 'year-end tools lists' opinion (27 Dec, 19:00 run). Quiet Sunday sweep (TechCrunch, OpenAI, Anthropic pages); nothing new from labs since 23 Dec
