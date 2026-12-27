@@ -72,25 +72,23 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-26)
-Our account: 26 Dec, 8 posts, views not returned, 0 likes on all readable posts, followers 8 (was 4), 0 replies sent found. Reply evidence is the 26 Dec scan of 5 big threads (200 rows, Top order, likes small) plus earlier scans. Numbers are tiny, so post lessons are weak.
+## Daily lessons (auto-updated 2026-12-27)
+Our account: 27 Dec, 7 main posts, 5 views and 1 like on the 4 readable ones, followers 5 (was 8), 12 hand-sent replies found, 0 likes on all. Numbers are tiny, so post lessons are weak. Reply evidence is the 27 Dec scan of 5 threads (150 rows) plus earlier scans.
 
 ### Posts: do more / do less
-- Do more: one-line AI-video how-to with a real clip at 12:00 and 18:00; best views so far were 24 (25 Dec 12:00) and 22 to 52 on earlier days.
-- Do more: plain "Honestly, ..." opinion with one concrete action; the only likes so far (2 and 2, 25 Dec).
-- Do more: news with a sceptical last line ("outsiders should check it"); 2 likes on 25 Dec.
+- Do more: one-line AI-video how-to with a real clip at 12:00 and 18:00; the only like on 27 Dec (18:01) and best views earlier (24, 52).
+- Do more: plain "Honestly, ..." opinion with one concrete action; the only other likes so far (25 Dec).
 - Do more: vary openers (question, number, how-to, worry); "NAME: fact. My take:" got 0 likes in 30+ posts.
-- Do more: voice what the crowd already feels (fatigue, limits, refusals).
-- Do less: "Hot take:" openers; 26 Dec 16:45 and 21:11 both used it and got 0 likes (cap is 1 a day now).
-- Do less: news posts above 3 a day and long posts (500+ characters) above 1 a day; none has returned meaningful views.
-- Do less: two posts on one theme in a day (26 Dec had two Anthropic posts).
+- Do more: voice what the crowd already feels (fatigue, limits, refusals, who is shouting at chatbots).
+- Do less: "Hot take:" openers, max 1 a day; 26 Dec uses got 0 likes.
+- Do less: long posts (500+ characters) above 1 a day; 27 Dec 14:32 and 19:30 got 2 and 1 views.
+- Do less: news posts above 3 a day and two posts on one theme in a day.
 
 ### Replies: do more / do less
-- Do more: 10 to 15 word joke or sarcastic read of the post's own claim (329 likes "secret skill files", 36 likes "probably watched AI slop this morning", 17 likes "actually make it Canes").
-- Do more: first-person one-liners with a concrete detail, only if real and not about us ("renamed grok to Athena", 10 likes); never invent one.
-- Do more: reply within 20 minutes of the post; 6 of the top 10 on 26 Dec, the top two within 11 minutes.
-- Do more: a 25 to 30 word factual correction of the headline when we know it ("He actually said...", 23 likes, 7 min).
-- Do more: small accounts win here; 6 of the top 10 had under 5,000 followers.
-- Do more: send the drafted lines or tick which ones are yours; 0 of about 45 drafts matched on 26 Dec.
-- Do less: questions ("when will...?", "how do you...?"); most got 0 likes, best 6.
-- Do less: agreeable 22 to 35 word replies ("Exactly.", "Great reminder:"), replies under threads over 60 minutes old, links, bare praise, insults at people.
+- Do more: take a side in 8 to 18 words: sceptical counter ("only if you're optimizing for outrage", 11 likes, 13 min) or a dry joke ("i stay polite just in case", 9 likes).
+- Do more: a plain first-person line from real use, or a short fact restated plainly ("not signing, but it will pass by default", 6 likes); never invent experience.
+- Do more: a strong 40 to 55 word opinion is fine when it has a clear stance (115 likes under xQc, 35 min in).
+- Do more: pick polarising threads under 40 minutes old; small accounts win, 7 of 10 top replies had under 2,000 followers.
+- Do more: send the drafted text or tick what was sent; 0 of about 70 drafts matched on 27 Dec.
+- Do less: "I'd love to see...", "Exactly.", "Great point" style agreeable replies of 25 to 45 words; 0 likes on all 12 sent.
+- Do less: many replies in one burst (10 in 20 minutes on 26 Dec), questions (0 to 3 likes), links, insults at people.
