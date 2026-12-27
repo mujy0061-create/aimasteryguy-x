@@ -256,9 +256,11 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-26 | 21:11 | Opinion | Hot take: check price and free-tier limits before the benchmark chart; Sonnet 5.6 on Free told me more than scores | anthropic.com/claude-opus-5-6-and-sonnet-5-6 (reply) | 009607c8-f82c-42d2-87f6-735b2f78338a | Scheduled | no | ~330 |
 | 2026-12-27 | 09:32 | News + take | CRYPTO HACKS: WSJ via TechCrunch, North Korean hackers used Gemini/Claude/ChatGPT/Grok in nearly every stage, FaceStealer $400m+, 1,400+ victims; take: video call face is no proof, confirm by second route | techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/ (reply) | 91268a4e-e52a-475a-9744-9bd5fdca1cb1 | Scheduled | yes (cards/20261227-0930.png) | ~640 |
 | 2026-12-27 | 10:50 | Opinion | Not convinced by an AI answer just because it sounds sure; trust the one that says check this part | Science chatbot study (already posted 26 Dec) | 565783ff-a12a-4e06-8beb-18cfdf388ad7 | Scheduled | no | ~310 |
+| 2026-12-27 | 14:32 | Long how-to | The best use of AI this week isn't a new model: 10-minute AI year-end review, 6 steps (gather notes, strip private data, find patterns, ask what to drop, argue back, 3 goals for March) | Own opinion/how-to, no news source | 2ee27a43-8256-47af-9072-dd145ef73a73 | Scheduled | yes (cards/20261227-1430.png) | ~1,150 |
 
 
 ## Do not repeat
+- AI year-end review how-to (27 Dec, 14:00 run). Quiet Sunday: Anthropic, OpenAI, TechCrunch, Apify official accounts had nothing new since 26 Dec; only 1 post scheduled, second slot skipped
 - North Korean crypto hackers using AI in nearly every stage (TechCrunch/WSJ), 'confident tone is cheap' opinion (27 Dec, 09:00 run). Quiet Sunday sweep; skipped: OpenAI 'A Sonnet for Another Machine' (404). Slots 09:32/10:50 to clear other task's 12:00 post
 - Science study on chatbots abandoning safe medical advice under pushback (TechCrunch), 'price and free tier before benchmarks' hot take (26 Dec, 19:00 run). Skipped: nothing else new from Anthropic/OpenAI pages since 23 Dec
 - Anthropic expanding safeguards (LLM-research blocks), 'bad first draft' hot take (26 Dec, 14:00 run). Quiet Saturday; TechCrunch/OpenAI/Anthropic pages had nothing newer. Slots 15:10/16:45 to clear other task's 14:00 and 18:00 posts
