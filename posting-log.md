@@ -259,9 +259,12 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-27 | 14:32 | Long how-to | The best use of AI this week isn't a new model: 10-minute AI year-end review, 6 steps (gather notes, strip private data, find patterns, ask what to drop, argue back, 3 goals for March) | Own opinion/how-to, no news source | 2ee27a43-8256-47af-9072-dd145ef73a73 | Scheduled | yes (cards/20261227-1430.png) | ~1,150 |
 | 2026-12-27 | 19:30 UTC | News | OPENAI: GPT-Ada helps physicists (M-theory accelerating-expansion model, Craig Standard Model lattice proof); take: better test than a benchmark, wait for outside reproduction | openai.com/index/gpt-ada-physics/ (reply) | cbd199cb-efac-416c-8e17-1e4cc8aec6c0 | Scheduled | yes (cards/20261227-1930.png) | ~690 |
 | 2026-12-27 | 21:10 UTC | Opinion | Overhyped: year-end best-AI-tools lists; underrated: keep the 2-3 tools you still opened in December | none | 8c5d258c-fc3f-4334-a01d-1f7247afc420 | Scheduled | no | ~250 |
+| 2026-12-28 | 09:31 UK | News | GOOGLE: Gemini Carbon/Neon guardrails against weakening cryptography, take: publish refusal lists | techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography | 96c9bfd3-6d59-4953-ab8a-c4733c2f0fb1 | Scheduled | yes | ~560 |
+| 2026-12-28 | 11:10 UK | Opinion | Honestly, weak chatbot answer: rewrite the question before switching model | none | 68dc41c4-aa3e-4bc1-8358-7282f0e6aaff | Scheduled | no | ~340 |
 
 
 ## Do not repeat
+- Google Gemini cryptography guardrails (TechCrunch), 'rewrite the question before switching model' opinion (28 Dec, 09:00 run). Quiet Monday sweep (TechCrunch, Anthropic, OpenAI pages); nothing new from labs since 23 Dec. Slots 09:31/11:10 clear other task's 14:00/18:00 posts
 - AI year-end review how-to (27 Dec, 14:00 run). Quiet Sunday: Anthropic, OpenAI, TechCrunch, Apify official accounts had nothing new since 26 Dec; only 1 post scheduled, second slot skipped
 - North Korean crypto hackers using AI in nearly every stage (TechCrunch/WSJ), 'confident tone is cheap' opinion (27 Dec, 09:00 run). Quiet Sunday sweep; skipped: OpenAI 'A Sonnet for Another Machine' (404). Slots 09:32/10:50 to clear other task's 12:00 post
 - Science study on chatbots abandoning safe medical advice under pushback (TechCrunch), 'price and free tier before benchmarks' hot take (26 Dec, 19:00 run). Skipped: nothing else new from Anthropic/OpenAI pages since 23 Dec
