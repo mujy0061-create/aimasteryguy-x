@@ -557,3 +557,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned: followers 5; likes 1 on the 18:01 how-to video post, 0 on all others; viewCount only for the 12:00 post (1) and 14:32 post (1). Each main post has 1 own reply.
 - Real comments on our posts: 1 (@shivpatel, 15:23 UTC, on the model-swap/framework point); answer drafted in the 20:10 list.
 - Reply lists: 20:10 list written (9 posts: DavidSacks, Teknium, vxunderground, ChrisCamillo, AndrewCurran_ x2, charliebcurran, TrueSlazac, gmkurtzer).
+
+## Status check 2026-12-28, 20:10 UTC
+- Published today (7 main posts so far): 09:31, 11:10, 14:01, 15:10, 16:45, 18:01, 19:31 UTC. Scheduled on X (4): "talk to it, voice mode" opinion 21:11 today, and on 29 Dec: depth how-to 12:00, 6 verbs carousel 14:00, prompt order how-to 18:00. Failed: none. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper returned: followers 5; likes 0 on every post; viewCount not returned. Each main post has 1 own reply.
+- Real comments on our posts: none found (to:AIMasteryGuy returned no rows).
+- Reply lists: 20:10 list written (10 posts: OpenAIDevs, poteto, Polymarket, spectatorindex, markgurman, IncomeSharks, Awk20000, TokenGremlin, naval, Pirat_Nation).
