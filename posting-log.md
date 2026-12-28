@@ -263,9 +263,12 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-28 | 11:10 UK | Opinion | Honestly, weak chatbot answer: rewrite the question before switching model | none | 68dc41c4-aa3e-4bc1-8358-7282f0e6aaff | Scheduled | no | ~340 |
 | 2026-12-28 | 15:10 UTC | Long breakdown | ANTHROPIC: two reports on how it trains Claude to be safe; scaled back inoculation prompting; evals better at overt than subtle failures; take: dropped-method honesty good, want outside testers | anthropic.com/research/aligning-claude (reply) | 9338272 | Scheduled | yes (cards/20261228-1510.png) | ~1,000 |
 | 2026-12-28 | 16:45 UTC | Opinion | I think the most underrated AI habit for 2027: ask a chatbot for its source and open it yourself | none | 9338275 | Scheduled | no | ~290 |
+| 2026-12-28 | 19:31 UTC | Opinion | Honestly, use AI to make writing shorter (cut to half the words, keep every fact) | none | 00b63038-f5ec-4aaa-855e-409d8bc15ead | Scheduled | no | ~300 |
+| 2026-12-28 | 21:11 UTC | Opinion | Underrated: talk to AI in voice mode, ramble 5 minutes, ask what you're avoiding | none | d7d53246-59cf-4174-b861-1e000a2e10b2 | Scheduled | no | ~310 |
 
 
 ## Do not repeat
+- 'Use AI to shorten writing' and 'voice mode to think out loud' opinions (28 Dec, 19:00 run). Quiet sweep (TechCrunch, Anthropic, OpenAI pages); nothing new since the 09:00 run, so two opinion posts, no news or card
 - Anthropic alignment training/evals reports (21 Dec, posted 28 Dec 14:00 run), 'open the source yourself' opinion. Quiet sweep (TechCrunch, OpenAI, Anthropic pages); nothing new since 23 Dec. Slots 15:10/16:45 to clear other task's 14:01 and 18:00 posts
 - Google Gemini cryptography guardrails (TechCrunch), 'rewrite the question before switching model' opinion (28 Dec, 09:00 run). Quiet Monday sweep (TechCrunch, Anthropic, OpenAI pages); nothing new from labs since 23 Dec. Slots 09:31/11:10 clear other task's 14:00/18:00 posts
 - AI year-end review how-to (27 Dec, 14:00 run). Quiet Sunday: Anthropic, OpenAI, TechCrunch, Apify official accounts had nothing new since 26 Dec; only 1 post scheduled, second slot skipped
