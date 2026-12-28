@@ -72,23 +72,24 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-27)
-Our account: 27 Dec, 7 main posts, 5 views and 1 like on the 4 readable ones, followers 5 (was 8), 12 hand-sent replies found, 0 likes on all. Numbers are tiny, so post lessons are weak. Reply evidence is the 27 Dec scan of 5 threads (150 rows) plus earlier scans.
+## Daily lessons (auto-updated 2026-12-28)
+Our account: 28 Dec, 7 main posts, 0 likes on all 4 readable, no views returned, followers 5 (flat), only 2 hand-sent replies found (0 likes). Numbers are tiny, so post lessons are weak. Reply evidence is the 28 Dec scan of 5 threads (150 rows) plus earlier scans.
 
 ### Posts: do more / do less
-- Do more: one-line AI-video how-to with a real clip at 12:00 and 18:00; the only like on 27 Dec (18:01) and best views earlier (24, 52).
+- Do more: one-line AI-video how-to with a real clip at 12:00 and 18:00; the only like on 27 Dec (18:01) and best views earlier (24, 52). 28 Dec 18:01 got 0, so treat as unproven.
 - Do more: plain "Honestly, ..." opinion with one concrete action; the only other likes so far (25 Dec).
 - Do more: vary openers (question, number, how-to, worry); "NAME: fact. My take:" got 0 likes in 30+ posts.
 - Do more: voice what the crowd already feels (fatigue, limits, refusals, who is shouting at chatbots).
 - Do less: "Hot take:" openers, max 1 a day; 26 Dec uses got 0 likes.
 - Do less: long posts (500+ characters) above 1 a day; 27 Dec 14:32 and 19:30 got 2 and 1 views.
 - Do less: news posts above 3 a day and two posts on one theme in a day.
+- Do less: "comment it" or question closers on carousel replies ("which cut will you try first? comment it", 28 Dec 14:01); engagement bait and 0 replies.
 
 ### Replies: do more / do less
-- Do more: take a side in 8 to 18 words: sceptical counter ("only if you're optimizing for outrage", 11 likes, 13 min) or a dry joke ("i stay polite just in case", 9 likes).
-- Do more: a plain first-person line from real use, or a short fact restated plainly ("not signing, but it will pass by default", 6 likes); never invent experience.
-- Do more: a strong 40 to 55 word opinion is fine when it has a clear stance (115 likes under xQc, 35 min in).
-- Do more: pick polarising threads under 40 minutes old; small accounts win, 7 of 10 top replies had under 2,000 followers.
-- Do more: send the drafted text or tick what was sent; 0 of about 70 drafts matched on 27 Dec.
-- Do less: "I'd love to see...", "Exactly.", "Great point" style agreeable replies of 25 to 45 words; 0 likes on all 12 sent.
-- Do less: many replies in one burst (10 in 20 minutes on 26 Dec), questions (0 to 3 likes), links, insults at people.
+- Do more: 5 to 15 words, one joke or one firm side, starting with a concrete noun or number ("Spent $2k on AI slop LMAO", 1,413 likes, 614 followers, 8 min in).
+- Do more: dry joke about the product or story ("rip 40gb of xcode storage", 370 likes; "i stay polite just in case", 9 likes); sarcastic reading of the news ("Not bro spending 2K...", 765 likes).
+- Do more: be inside 15 minutes of a 1,000+ like post; 6 of the top 10 on 28 Dec landed in that window.
+- Do more: a firm 20 to 50 word stance only when you hold a clear side (2,090 likes for a blunt challenge, 184 for a copyright explanation); never invent experience.
+- Do more: send the drafted text or tick what was sent; 0 of 68 drafts matched 28 Dec, and the 2 sent replies were not on any list.
+- Do less: balanced "X, but Y" analysis of 25 to 45 words, "I'd love to see...", "Exactly.", "The real test is..."; 0 likes on every sent reply since 24 Dec.
+- Do less: "Everyone I know..." or any claimed experience in drafts; questions (1 to 14 likes), links, bursts of 10 replies in 20 minutes, insults at people.
