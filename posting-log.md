@@ -265,9 +265,12 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-28 | 16:45 UTC | Opinion | I think the most underrated AI habit for 2027: ask a chatbot for its source and open it yourself | none | 9338275 | Scheduled | no | ~290 |
 | 2026-12-28 | 19:31 UTC | Opinion | Honestly, use AI to make writing shorter (cut to half the words, keep every fact) | none | 00b63038-f5ec-4aaa-855e-409d8bc15ead | Scheduled | no | ~300 |
 | 2026-12-28 | 21:11 UTC | Opinion | Underrated: talk to AI in voice mode, ramble 5 minutes, ask what you're avoiding | none | d7d53246-59cf-4174-b861-1e000a2e10b2 | Scheduled | no | ~310 |
+| 2026-12-29 | 09:31 UTC | News | OPENAI: perplexity-based speed limit proposal, METR blind spot, my take | TechCrunch 28 Dec | 5bc35cb0-37f4-4851-8006-ef9f513168d5 | Scheduled | yes | ~480 |
+| 2026-12-29 | 10:55 UTC | Opinion | Honestly, reading code you didn't write is the 2027 skill (Epoch AI 19,000 flaws, junior squeeze) | TechCrunch 28 Dec | a5ecb563-3b50-4e26-adbf-1d57104e6dc9 | Scheduled | no | ~430 |
 
 
 ## Do not repeat
+- OpenAI/perplexity speed limit (TechCrunch), 'review code you didn't write' security flaws opinion (29 Dec, 09:00 run). Skipped: TechCrunch 'OpenAI ships your roadmap' opinion piece. Slots 09:31/10:55 to clear other task's 12:00 post
 - 'Use AI to shorten writing' and 'voice mode to think out loud' opinions (28 Dec, 19:00 run). Quiet sweep (TechCrunch, Anthropic, OpenAI pages); nothing new since the 09:00 run, so two opinion posts, no news or card
 - Anthropic alignment training/evals reports (21 Dec, posted 28 Dec 14:00 run), 'open the source yourself' opinion. Quiet sweep (TechCrunch, OpenAI, Anthropic pages); nothing new since 23 Dec. Slots 15:10/16:45 to clear other task's 14:01 and 18:00 posts
 - Google Gemini cryptography guardrails (TechCrunch), 'rewrite the question before switching model' opinion (28 Dec, 09:00 run). Quiet Monday sweep (TechCrunch, Anthropic, OpenAI pages); nothing new from labs since 23 Dec. Slots 09:31/11:10 clear other task's 14:00/18:00 posts
