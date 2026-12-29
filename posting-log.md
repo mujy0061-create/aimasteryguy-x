@@ -573,3 +573,10 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: Blotato analytics null on all posts. Scraper returned: followers 5; likes 0 on every post; viewCount not returned. Each main post has 1 own reply.
 - Real comments on our posts: none found (to:AIMasteryGuy returned no rows).
 - Reply lists: 20:10 list written (10 posts: OpenAIDevs, poteto, Polymarket, spectatorindex, markgurman, IncomeSharks, Awk20000, TokenGremlin, naval, Pirat_Nation).
+
+## Status check 2026-12-29, 20:10 UTC
+- Published today (6 main posts): 09:31, 10:55, 12:00, 14:01, 15:10, 16:45 and 18:01 UTC (7 in total counting the 18:01 how-to). Failed (1): 19:31 "TOKENS" post, error "Could not post to Twitter: Your account is temporarily locked. Please log in to https://x.com to unlock your account." Scheduled on X (1 today): Nvidia startup deals post 21:11 (likely to fail while the lock stays). Also on 30 Dec: 6 checks carousel 14:00, best-take how-to 18:00. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: Blotato analytics null on all posts. Scraper unavailable (Apify "Monthly usage hard limit exceeded"), so no views, likes or follower count recorded.
+- Real comments on our posts: could not check (scraper blocked).
+- Reply lists: 20:10 list NOT written, the scraper is blocked by the Apify monthly limit.
+- Action needed from Mujy: unlock the X account by logging in at x.com, and raise or reset the Apify monthly usage limit.
