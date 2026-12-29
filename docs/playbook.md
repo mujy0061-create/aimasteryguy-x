@@ -73,6 +73,7 @@ Across all 1,102 posts:
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
 ## Daily lessons (auto-updated 2026-12-28)
+Note 29 Dec: no new data (Apify limit hit, X account locked); lessons below are unchanged from 28 Dec.
 Our account: 28 Dec, 7 main posts, 0 likes on all 4 readable, no views returned, followers 5 (flat), only 2 hand-sent replies found (0 likes). Numbers are tiny, so post lessons are weak. Reply evidence is the 28 Dec scan of 5 threads (150 rows) plus earlier scans.
 
 ### Posts: do more / do less
