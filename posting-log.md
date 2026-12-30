@@ -588,3 +588,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Action needed from Mujy: unlock the X account by logging in at x.com, and raise or reset the Apify monthly usage limit.
 
 | 2026-12-30 | 19:31 | News+take | GOOGLE DOCS: TechCrunch guide to switching off Gemini pop-ups... | techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/ | 0329272b-7744-4896-ad00-3092c26f9ac5 | scheduled | yes | ~330 |
+
+## Status check 2026-12-30, 20:10 UTC
+- Published today: 0. Failed (5): 09:31, 11:11, 14:01 and 19:31 "Your account is temporarily locked. Please log in to https://x.com to unlock your account."; 18:02 how-to video "Could not upload media to Twitter". Scheduled on X (2): 31 Dec 14:00 carousel, 18:00 video. (TikTok/Instagram schedules for another account ignored.)
+- Numbers: none recorded. Scraper blocked by Apify "Monthly usage hard limit exceeded", so no views, likes, followers or real replies checked.
+- Reply lists: 20:10 list NOT written, scraper blocked.
+- Action needed from Mujy: unlock the X account at x.com, raise or reset the Apify monthly limit.
