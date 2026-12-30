@@ -594,3 +594,4 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Numbers: none recorded. Scraper blocked by Apify "Monthly usage hard limit exceeded", so no views, likes, followers or real replies checked.
 - Reply lists: 20:10 list NOT written, scraper blocked.
 - Action needed from Mujy: unlock the X account at x.com, raise or reset the Apify monthly limit.
+- 2026-12-30: followers unknown (5 on 28 Dec), 0 posts published (account locked), replies sent unknown, 90-day post views >=224 (27 Dec, upper bound), best item none, main change: Mujy must unlock X account and lift Apify limit; lessons unchanged
