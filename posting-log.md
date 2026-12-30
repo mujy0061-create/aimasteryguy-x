@@ -276,6 +276,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-30 | 09:31 UTC | News | META: NYT recording of chief AI officer Wang vs Meta public line; he apologised; take: judge by what ships (reply: source) | TechCrunch 29 Dec | 1aa2e1c1-d819-4dad-b7cb-8f3d24c2716a | Scheduled | yes (cards/20261230-0930.png) | ~610 |
 | 2026-12-30 | 11:11 UTC | Opinion | Not convinced 'best model' matters in 2027; open-weight good enough, pay for frontier only after a cheaper one fails | TechCrunch 29 Dec (reply) | 3553bf40-6fa3-4963-b0eb-6aa595a1c0e9 | Scheduled | no | ~420 |
 ## Do not repeat
+- Google Docs Gemini pop-ups off-switch guide (TechCrunch 30 Dec, 19:00 run), scheduled 19:31 UK. Only fresh story; second slot skipped (nothing else new, X account lock unresolved: 09:31/11:11/14:01 posts failed locked, 18:02 failed media upload)
 - 30 Dec 14:00 run: NOT scheduled. X account still locked (09:31, 11:11, 14:01 posts all failed with "account is temporarily locked"). Needs Mujy to log in at x.com and unlock.
 - Meta Alexandr Wang leaked recording (TechCrunch/NYT), 'open-weight good enough' opinion (30 Dec, 09:00 run). Skipped: XPeng humanoid robots, Nvidia top startup bets (same story as 29 Dec). Note: X account was locked on 29 Dec; 21:11 and 19:31 posts failed. Slots 09:31/11:11 clear other task's 14:00 and 18:00 posts
 - Ramp token use +89% / flat spend and Nvidia 139 startup deals (TechCrunch 29 Dec, 19:00 run).
@@ -585,3 +586,5 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Real comments on our posts: could not check (scraper blocked).
 - Reply lists: 20:10 list NOT written, the scraper is blocked by the Apify monthly limit.
 - Action needed from Mujy: unlock the X account by logging in at x.com, and raise or reset the Apify monthly usage limit.
+
+| 2026-12-30 | 19:31 | News+take | GOOGLE DOCS: TechCrunch guide to switching off Gemini pop-ups... | techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/ | 0329272b-7744-4896-ad00-3092c26f9ac5 | scheduled | yes | ~330 |
