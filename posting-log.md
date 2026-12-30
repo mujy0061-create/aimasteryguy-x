@@ -273,7 +273,10 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 
 | 2026-12-29 | 19:31 UTC | News | TOKENS: Ramp data, token use +89% since summer, spend flat; track cost per task | TechCrunch 29 Dec | 02b0cad7-dacd-49f6-b76b-4331ae36c574 | Scheduled | yes | ~330 |
 | 2026-12-29 | 21:11 UTC | News | NVIDIA: 139 startup deals in 2026 vs 67 and 54; kingmaker take | TechCrunch 29 Dec (PitchBook) | a03fa433-c990-408b-a76e-7c53704f61d3 | Scheduled | yes | ~320 |
+| 2026-12-30 | 09:31 UTC | News | META: NYT recording of chief AI officer Wang vs Meta public line; he apologised; take: judge by what ships (reply: source) | TechCrunch 29 Dec | 1aa2e1c1-d819-4dad-b7cb-8f3d24c2716a | Scheduled | yes (cards/20261230-0930.png) | ~610 |
+| 2026-12-30 | 11:11 UTC | Opinion | Not convinced 'best model' matters in 2027; open-weight good enough, pay for frontier only after a cheaper one fails | TechCrunch 29 Dec (reply) | 3553bf40-6fa3-4963-b0eb-6aa595a1c0e9 | Scheduled | no | ~420 |
 ## Do not repeat
+- Meta Alexandr Wang leaked recording (TechCrunch/NYT), 'open-weight good enough' opinion (30 Dec, 09:00 run). Skipped: XPeng humanoid robots, Nvidia top startup bets (same story as 29 Dec). Note: X account was locked on 29 Dec; 21:11 and 19:31 posts failed. Slots 09:31/11:11 clear other task's 14:00 and 18:00 posts
 - Ramp token use +89% / flat spend and Nvidia 139 startup deals (TechCrunch 29 Dec, 19:00 run).
 - Resource list 29 Dec: whisper.cpp, ComfyUI, Piper, Open WebUI (do not list again before 12 Jan); 'one chatbot, one habit' opinion (29 Dec, 14:00 run). Quiet sweep (TechCrunch): all 28 Dec stories already posted. Slots 15:10/16:45 to clear other task's 14:01 and 18:00 posts
 - OpenAI/perplexity speed limit (TechCrunch), 'review code you didn't write' security flaws opinion (29 Dec, 09:00 run). Skipped: TechCrunch 'OpenAI ships your roadmap' opinion piece. Slots 09:31/10:55 to clear other task's 12:00 post
