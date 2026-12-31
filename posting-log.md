@@ -275,6 +275,9 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-29 | 21:11 UTC | News | NVIDIA: 139 startup deals in 2026 vs 67 and 54; kingmaker take | TechCrunch 29 Dec (PitchBook) | a03fa433-c990-408b-a76e-7c53704f61d3 | Scheduled | yes | ~320 |
 | 2026-12-30 | 09:31 UTC | News | META: NYT recording of chief AI officer Wang vs Meta public line; he apologised; take: judge by what ships (reply: source) | TechCrunch 29 Dec | 1aa2e1c1-d819-4dad-b7cb-8f3d24c2716a | Scheduled | yes (cards/20261230-0930.png) | ~610 |
 | 2026-12-30 | 11:11 UTC | Opinion | Not convinced 'best model' matters in 2027; open-weight good enough, pay for frontier only after a cheaper one fails | TechCrunch 29 Dec (reply) | 3553bf40-6fa3-4963-b0eb-6aa595a1c0e9 | Scheduled | no | ~420 |
+| 2026-12-31 | 09:31 UTC | News+take | XPENG: CEO says humanoid robots out-earn cars in 3-4 years, IRON mass production Jan 2027; take: a pitch not a result | techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/ (reply) | 0457b093-2f62-4ecd-88b0-152dadbad2bf | scheduled | yes (cards/20261231-0930.png) | ~640 |
+| 2026-12-31 | 11:10 UTC | Opinion+news | 2027 AI prices: Tunguz GPU rents double vs cheaper tokens; my bet cheap to use, dear to build | techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/ (reply) | 02a442ec-3669-4fed-ae3d-d4baab1dc147 | scheduled | yes (cards/20261231-1110.png) | ~510 |
+
 ## Do not repeat
 - Google Docs Gemini pop-ups off-switch guide (TechCrunch 30 Dec, 19:00 run), scheduled 19:31 UK. Only fresh story; second slot skipped (nothing else new, X account lock unresolved: 09:31/11:11/14:01 posts failed locked, 18:02 failed media upload)
 - 30 Dec 14:00 run: NOT scheduled. X account still locked (09:31, 11:11, 14:01 posts all failed with "account is temporarily locked"). Needs Mujy to log in at x.com and unlock.
@@ -595,3 +598,4 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Reply lists: 20:10 list NOT written, scraper blocked.
 - Action needed from Mujy: unlock the X account at x.com, raise or reset the Apify monthly limit.
 - 2026-12-30: followers unknown (5 on 28 Dec), 0 posts published (account locked), replies sent unknown, 90-day post views >=224 (27 Dec, upper bound), best item none, main change: Mujy must unlock X account and lift Apify limit; lessons unchanged
+- 2026-12-31: XPeng IRON robots CEO forecast; 2027 GPU rent vs token price predictions
