@@ -599,3 +599,6 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Action needed from Mujy: unlock the X account at x.com, raise or reset the Apify monthly limit.
 - 2026-12-30: followers unknown (5 on 28 Dec), 0 posts published (account locked), replies sent unknown, 90-day post views >=224 (27 Dec, upper bound), best item none, main change: Mujy must unlock X account and lift Apify limit; lessons unchanged
 - 2026-12-31: XPeng IRON robots CEO forecast; 2027 GPU rent vs token price predictions
+
+## Run 2026-12-31 14:09 UTC
+- NOT scheduled. X account still locked: 31 Dec 09:31, 11:10 and 14:01 posts all failed "Your account is temporarily locked". 18:00 video still scheduled and will likely fail. Mujy must log in at x.com to unlock; Apify limit also blocked earlier.
