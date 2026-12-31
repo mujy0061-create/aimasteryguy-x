@@ -602,3 +602,10 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 
 ## Run 2026-12-31 14:09 UTC
 - NOT scheduled. X account still locked: 31 Dec 09:31, 11:10 and 14:01 posts all failed "Your account is temporarily locked". 18:00 video still scheduled and will likely fail. Mujy must log in at x.com to unlock; Apify limit also blocked earlier.
+
+## Status check 2026-12-31, 20:10 UTC
+- Published today: 0. Failed (4): 09:31, 11:10 and 14:01 "Your account is temporarily locked. Please log in to https://x.com to unlock your account."; 18:01 video "Could not upload media to Twitter". Scheduled on X: none (the 4 schedules listed are TikTok/Instagram for another account, ignored).
+- Numbers: Blotato analytics none (no published posts). Scraper "from:AIMasteryGuy since:2026-12-31" returned no rows; followers not returned.
+- Real replies to our posts: none (to:AIMasteryGuy returned no rows).
+- Reply lists: 20:10 list written (8 posts: aelluswamy, spectatorindex, unusual_whales, AndrewCurran_, ai_for_success, AlexFinn, Pirat_Nation, kimmonismus). Used apidojo/tweet-scraper because the kaitoeasyapi actor is discontinued (410); routine prompt needs updating.
+- Action needed from Mujy: unlock the X account at x.com (posts failing since 29 Dec).
