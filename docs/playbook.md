@@ -72,8 +72,8 @@ Across all 1,102 posts:
 - Each news post gets a self-reply with the source link.
 - Nightly: Mujy sends 15 to 20 replies from the check-in list, and answers comments on our posts.
 
-## Daily lessons (auto-updated 2026-12-28)
-Note 29 Dec: no new data (Apify limit hit, X account locked); lessons below are unchanged from 28 Dec.
+## Daily lessons (auto-updated 2026-12-31)
+Note 31 Dec: X account locked since 29 Dec, 0 posts, no own data. Post lessons unchanged from 28 Dec. One reply item added from the 31 Dec scan of 3 threads (147 rows).
 Our account: 28 Dec, 7 main posts, 0 likes on all 4 readable, no views returned, followers 5 (flat), only 2 hand-sent replies found (0 likes). Numbers are tiny, so post lessons are weak. Reply evidence is the 28 Dec scan of 5 threads (150 rows) plus earlier scans.
 
 ### Posts: do more / do less
@@ -93,4 +93,5 @@ Our account: 28 Dec, 7 main posts, 0 likes on all 4 readable, no views returned,
 - Do more: a firm 20 to 50 word stance only when you hold a clear side (2,090 likes for a blunt challenge, 184 for a copyright explanation); never invent experience.
 - Do more: send the drafted text or tick what was sent; 0 of 68 drafts matched 28 Dec, and the 2 sent replies were not on any list.
 - Do less: balanced "X, but Y" analysis of 25 to 45 words, "I'd love to see...", "Exactly.", "The real test is..."; 0 likes on every sent reply since 24 Dec.
+- Do more: on a 20k-like post, the top replies were 8 and 17 words, posted 8 to 9 min in, from accounts of 1.7k and 3.3k followers (72 and 57 likes); 26 to 34 word replies got 4 to 5 likes (31 Dec).
 - Do less: "Everyone I know..." or any claimed experience in drafts; questions (1 to 14 likes), links, bursts of 10 replies in 20 minutes, insults at people.
