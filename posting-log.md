@@ -619,3 +619,10 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 
 ## Run 2027-01-01 19:09 UTC
 - NOT scheduled. X account still locked: every X post since 29 Dec 19:31 has failed "Your account is temporarily locked" (latest 1 Jan 09:34 and 11:14). No X posts pending in Blotato. Mujy must log in at x.com to unlock.
+
+## Status check 2027-01-01, 20:10 UTC
+- Published today: 0. Failed (2): 09:34 and 11:14 "Your account is temporarily locked. Please log in to https://x.com to unlock your account." Scheduled on X: none (the 4 schedules listed are TikTok/Instagram for another account, ignored).
+- Numbers: Blotato analytics none (no published posts). Scraper "from:AIMasteryGuy since:2027-01-01" returned no rows; followers not returned.
+- Real replies to our posts: none (to:AIMasteryGuy returned no rows).
+- Reply lists: 20:10 list written (8 posts: asha_shar, thdxr, Polymarket, Kalshi, AndrewCurran_ x2, testingcatalog, kimmonismus). No 18:10 list existed.
+- Action needed from Mujy: unlock the X account at x.com (posts failing since 29 Dec).
