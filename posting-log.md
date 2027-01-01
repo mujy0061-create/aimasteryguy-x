@@ -616,3 +616,6 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 
 ## Run 2027-01-01 14:09 UTC
 - NOT scheduled. X account still locked: 1 Jan 09:34 and 11:14 posts failed "Your account is temporarily locked". Mujy must log in at x.com to unlock. Also the 31 Dec 18:01 video failed on media upload. Blotato schedules for X: none pending.
+
+## Run 2027-01-01 19:09 UTC
+- NOT scheduled. X account still locked: every X post since 29 Dec 19:31 has failed "Your account is temporarily locked" (latest 1 Jan 09:34 and 11:14). No X posts pending in Blotato. Mujy must log in at x.com to unlock.
