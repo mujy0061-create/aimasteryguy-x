@@ -279,6 +279,7 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 | 2026-12-31 | 11:10 UTC | Opinion+news | 2027 AI prices: Tunguz GPU rents double vs cheaper tokens; my bet cheap to use, dear to build | techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/ (reply) | 02a442ec-3669-4fed-ae3d-d4baab1dc147 | scheduled | yes (cards/20261231-1110.png) | ~510 |
 
 ## Do not repeat
+- 2027-01-01: Riemann hypothesis AI proofs (OpenAI/Anthropic); AI graveyard (Mem, Anything shutdowns)
 - Google Docs Gemini pop-ups off-switch guide (TechCrunch 30 Dec, 19:00 run), scheduled 19:31 UK. Only fresh story; second slot skipped (nothing else new, X account lock unresolved: 09:31/11:11/14:01 posts failed locked, 18:02 failed media upload)
 - 30 Dec 14:00 run: NOT scheduled. X account still locked (09:31, 11:11, 14:01 posts all failed with "account is temporarily locked"). Needs Mujy to log in at x.com and unlock.
 - Meta Alexandr Wang leaked recording (TechCrunch/NYT), 'open-weight good enough' opinion (30 Dec, 09:00 run). Skipped: XPeng humanoid robots, Nvidia top startup bets (same story as 29 Dec). Note: X account was locked on 29 Dec; 21:11 and 19:31 posts failed. Slots 09:31/11:11 clear other task's 14:00 and 18:00 posts
@@ -593,6 +594,8 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 
 | 2026-12-30 | 19:31 | News+take | GOOGLE DOCS: TechCrunch guide to switching off Gemini pop-ups... | techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/ | 0329272b-7744-4896-ad00-3092c26f9ac5 | scheduled | yes | ~330 |
 
+| 2027-01-01 | 09:34 | News+take (long) | AI MATH: TechCrunch, summarising NYT, says OpenAI agents cracked the Riemann hypothesis; Anthropic researcher claimed a proof 3 weeks earlier... | techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/ | 764a3b3c-19ce-4eee-a905-7801977223f7 | scheduled | yes | ~700 |
+| 2027-01-01 | 11:14 | News+take | AI SHUTDOWNS: TechCrunch AI graveyard, Mem closes 15 Jan, Anything offline 4 Jan... | techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/ | f3dcd5fd-5cae-4880-a987-663f49843f2d | scheduled | yes | ~300 |
 ## Status check 2026-12-30, 20:10 UTC
 - Published today: 0. Failed (5): 09:31, 11:11, 14:01 and 19:31 "Your account is temporarily locked. Please log in to https://x.com to unlock your account."; 18:02 how-to video "Could not upload media to Twitter". Scheduled on X (2): 31 Dec 14:00 carousel, 18:00 video. (TikTok/Instagram schedules for another account ignored.)
 - Numbers: none recorded. Scraper blocked by Apify "Monthly usage hard limit exceeded", so no views, likes, followers or real replies checked.
