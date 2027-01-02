@@ -627,3 +627,6 @@ Note 30 Nov 2026: Blotato reports the account has no X Premium (`twitterSubscrip
 - Reply lists: 20:10 list written (8 posts: asha_shar, thdxr, Polymarket, Kalshi, AndrewCurran_ x2, testingcatalog, kimmonismus). No 18:10 list existed.
 - Action needed from Mujy: unlock the X account at x.com (posts failing since 29 Dec).
 - 2027-01-01: followers unknown (5 on 28 Dec), 0 posts (account locked), 0 replies found, 90-day post views >=224 (upper bound, 0.04% of 500k), best item none, main change: unlock X; reply drafts 3 to 15 words within 3 minutes
+
+## Run 2027-01-02 09:09 UTC
+- NOT scheduled. X account still locked: every X post since 29 Dec 19:31 has failed "Your account is temporarily locked" (latest 1 Jan 09:34 and 11:14). No X posts pending in Blotato. Mujy must log in at x.com to unlock.
